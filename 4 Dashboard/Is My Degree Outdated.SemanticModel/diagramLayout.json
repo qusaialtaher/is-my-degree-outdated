@@ -1,0 +1,178 @@
+{
+  "version": "1.1.0",
+  "diagrams": [
+    {
+      "ordinal": 0,
+      "scrollPosition": {
+        "x": 0,
+        "y": 0
+      },
+      "nodes": [
+        {
+          "location": {
+            "x": 1585.9057510882997,
+            "y": 525.29853920675419
+          },
+          "nodeIndex": "_Measures",
+          "nodeLineageTag": "a18e5eec-eb9c-40a0-93d6-0dc26f99af8e",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 334.24941999133677,
+            "y": 761.76819153252347
+          },
+          "nodeIndex": "Ads",
+          "nodeLineageTag": "5c28ad3c-8fa5-4739-9007-ea2be83183d0",
+          "size": {
+            "height": 224,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1067.7395733954581,
+            "y": 423.66817663941492
+          },
+          "nodeIndex": "AreaCountry",
+          "nodeLineageTag": "de60b7be-50fa-4d64-98e5-9d949ecfaaf5",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 783.54365547618318,
+            "y": 650.36564670717041
+          },
+          "nodeIndex": "Country",
+          "nodeLineageTag": "a9d9f30b-f515-4c5a-8c64-49a32e64f1d9",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1334.0357253125605,
+            "y": 773.7839088960618
+          },
+          "nodeIndex": "Coverage",
+          "nodeLineageTag": "42e65459-6494-4395-abe0-1b7c580051b4",
+          "size": {
+            "height": 224,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 50,
+            "y": 757.30488028536547
+          },
+          "nodeIndex": "Role",
+          "nodeLineageTag": "8f0a46f4-0567-48db-aca2-847fc3782585",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1067.7744626704743,
+            "y": -50
+          },
+          "nodeIndex": "Skill",
+          "nodeLineageTag": "efdc116b-074c-4261-a50c-cfc19c64bf9f",
+          "size": {
+            "height": 272,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1351.9057510882997,
+            "y": 272.89282633896789
+          },
+          "nodeIndex": "SkillArea",
+          "nodeLineageTag": "01cb4091-6dd7-476c-8876-f75b6df78c83",
+          "size": {
+            "height": 176,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 783.57545847354663,
+            "y": 256.46375082137263
+          },
+          "nodeIndex": "SkillCountry",
+          "nodeLineageTag": "2fae286a-31ce-4338-ba4c-dce0d31ba5ce",
+          "size": {
+            "height": 152,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 950.43031584428672,
+            "y": 1000.6039961027087
+          },
+          "nodeIndex": "StressRuns",
+          "nodeLineageTag": "b6284394-b129-41d3-89f1-12e60a31a5a3",
+          "size": {
+            "height": 296,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 618.45865748527444,
+            "y": 1000.5970784135084
+          },
+          "nodeIndex": "University",
+          "nodeLineageTag": "094b1f90-7b69-4522-82c3-1b2bc3e47ee3",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1819.9057510882997,
+            "y": 599.29853920675419
+          },
+          "nodeIndex": "AIUse",
+          "nodeLineageTag": "db71e1f4-ed99-4e15-9f3d-2fb01c257c49",
+          "size": {
+            "height": 152,
+            "width": 234
+          },
+          "zIndex": 0
+        }
+      ],
+      "name": "All tables",
+      "zoomValue": 100,
+      "pinKeyFieldsToTop": false,
+      "showExtraHeaderInfo": false,
+      "hideKeyFieldsWhenCollapsed": false,
+      "tablesLocked": false
+    }
+  ],
+  "selectedDiagram": "All tables",
+  "defaultDiagram": "All tables"
+}

@@ -1,0 +1,351 @@
+Country,Skill,Share entry/junior
+Egypt,Generative AI / LLMs,0.09589
+Egypt,AI (general),0.226027
+Egypt,Machine learning,0.09589
+Egypt,Data analysis / BI,0.19863
+Egypt,Power BI,0.034247
+Egypt,Tableau,0.027397
+Egypt,Big data / ETL,0.075342
+Egypt,Excel,0.041096
+Egypt,SQL / databases,0.417808
+Egypt,Cloud (AWS/Azure/GCP),0.308219
+Egypt,Docker / Kubernetes,0.164384
+Egypt,Cybersecurity,0.232877
+Egypt,IoT,0.006849
+Egypt,Robotics,0.006849
+Egypt,Web (front/back-end),0.321918
+Egypt,Mobile apps,0.075342
+Egypt,Git / version control,0.191781
+Egypt,Agile / Scrum,0.164384
+Egypt,Testing / QA,0.273973
+Egypt,CI/CD / DevOps,0.150685
+Egypt,OOP / design,0.047945
+Egypt,Networking,0.349315
+Egypt,Embedded / hardware,0.047945
+Egypt,Linux / OS,0.287671
+Egypt,Python,0.246575
+Egypt,Java,0.047945
+Egypt,C# / .NET,0.075342
+Egypt,C / C++,0.013699
+Egypt,JavaScript / TypeScript,0.123288
+Egypt,Other languages,0.027397
+Egypt,Statistics / math,0.027397
+Egypt,ERP (SAP/Odoo/Oracle),0.09589
+Egypt,Communication / teamwork,0.335616
+Egypt,English required,0.212329
+Egypt,Arabic required,0.061644
+Iraq,Generative AI / LLMs,0.0
+Iraq,AI (general),0.090909
+Iraq,Machine learning,0.0
+Iraq,Data analysis / BI,0.272727
+Iraq,Power BI,0.090909
+Iraq,Tableau,0.090909
+Iraq,Big data / ETL,0.090909
+Iraq,Excel,0.181818
+Iraq,SQL / databases,0.363636
+Iraq,Cloud (AWS/Azure/GCP),0.272727
+Iraq,Docker / Kubernetes,0.272727
+Iraq,Cybersecurity,0.363636
+Iraq,IoT,0.0
+Iraq,Robotics,0.0
+Iraq,Web (front/back-end),0.272727
+Iraq,Mobile apps,0.0
+Iraq,Git / version control,0.272727
+Iraq,Agile / Scrum,0.0
+Iraq,Testing / QA,0.181818
+Iraq,CI/CD / DevOps,0.090909
+Iraq,OOP / design,0.181818
+Iraq,Networking,0.454545
+Iraq,Embedded / hardware,0.0
+Iraq,Linux / OS,0.363636
+Iraq,Python,0.181818
+Iraq,Java,0.090909
+Iraq,C# / .NET,0.090909
+Iraq,C / C++,0.0
+Iraq,JavaScript / TypeScript,0.272727
+Iraq,Other languages,0.0
+Iraq,Statistics / math,0.090909
+Iraq,ERP (SAP/Odoo/Oracle),0.0
+Iraq,Communication / teamwork,0.454545
+Iraq,English required,0.363636
+Iraq,Arabic required,0.272727
+Jordan,Generative AI / LLMs,0.190476
+Jordan,AI (general),0.261905
+Jordan,Machine learning,0.047619
+Jordan,Data analysis / BI,0.214286
+Jordan,Power BI,0.047619
+Jordan,Tableau,0.047619
+Jordan,Big data / ETL,0.142857
+Jordan,Excel,0.095238
+Jordan,SQL / databases,0.5
+Jordan,Cloud (AWS/Azure/GCP),0.404762
+Jordan,Docker / Kubernetes,0.261905
+Jordan,Cybersecurity,0.142857
+Jordan,IoT,0.047619
+Jordan,Robotics,0.0
+Jordan,Web (front/back-end),0.452381
+Jordan,Mobile apps,0.238095
+Jordan,Git / version control,0.238095
+Jordan,Agile / Scrum,0.119048
+Jordan,Testing / QA,0.52381
+Jordan,CI/CD / DevOps,0.261905
+Jordan,OOP / design,0.119048
+Jordan,Networking,0.214286
+Jordan,Embedded / hardware,0.02381
+Jordan,Linux / OS,0.190476
+Jordan,Python,0.238095
+Jordan,Java,0.095238
+Jordan,C# / .NET,0.166667
+Jordan,C / C++,0.047619
+Jordan,JavaScript / TypeScript,0.238095
+Jordan,Other languages,0.047619
+Jordan,Statistics / math,0.047619
+Jordan,ERP (SAP/Odoo/Oracle),0.047619
+Jordan,Communication / teamwork,0.52381
+Jordan,English required,0.238095
+Jordan,Arabic required,0.142857
+Lebanon,Generative AI / LLMs,0.131148
+Lebanon,AI (general),0.278689
+Lebanon,Machine learning,0.04918
+Lebanon,Data analysis / BI,0.229508
+Lebanon,Power BI,0.098361
+Lebanon,Tableau,0.0
+Lebanon,Big data / ETL,0.081967
+Lebanon,Excel,0.098361
+Lebanon,SQL / databases,0.442623
+Lebanon,Cloud (AWS/Azure/GCP),0.377049
+Lebanon,Docker / Kubernetes,0.065574
+Lebanon,Cybersecurity,0.196721
+Lebanon,IoT,0.0
+Lebanon,Robotics,0.0
+Lebanon,Web (front/back-end),0.377049
+Lebanon,Mobile apps,0.065574
+Lebanon,Git / version control,0.229508
+Lebanon,Agile / Scrum,0.065574
+Lebanon,Testing / QA,0.360656
+Lebanon,CI/CD / DevOps,0.229508
+Lebanon,OOP / design,0.04918
+Lebanon,Networking,0.344262
+Lebanon,Embedded / hardware,0.016393
+Lebanon,Linux / OS,0.196721
+Lebanon,Python,0.213115
+Lebanon,Java,0.065574
+Lebanon,C# / .NET,0.114754
+Lebanon,C / C++,0.016393
+Lebanon,JavaScript / TypeScript,0.245902
+Lebanon,Other languages,0.0
+Lebanon,Statistics / math,0.016393
+Lebanon,ERP (SAP/Odoo/Oracle),0.114754
+Lebanon,Communication / teamwork,0.311475
+Lebanon,English required,0.180328
+Lebanon,Arabic required,0.032787
+Oman,Generative AI / LLMs,0.038462
+Oman,AI (general),0.153846
+Oman,Machine learning,0.038462
+Oman,Data analysis / BI,0.269231
+Oman,Power BI,0.0
+Oman,Tableau,0.0
+Oman,Big data / ETL,0.038462
+Oman,Excel,0.038462
+Oman,SQL / databases,0.269231
+Oman,Cloud (AWS/Azure/GCP),0.307692
+Oman,Docker / Kubernetes,0.038462
+Oman,Cybersecurity,0.269231
+Oman,IoT,0.153846
+Oman,Robotics,0.038462
+Oman,Web (front/back-end),0.269231
+Oman,Mobile apps,0.038462
+Oman,Git / version control,0.115385
+Oman,Agile / Scrum,0.038462
+Oman,Testing / QA,0.307692
+Oman,CI/CD / DevOps,0.076923
+Oman,OOP / design,0.076923
+Oman,Networking,0.538462
+Oman,Embedded / hardware,0.115385
+Oman,Linux / OS,0.192308
+Oman,Python,0.153846
+Oman,Java,0.0
+Oman,C# / .NET,0.0
+Oman,C / C++,0.038462
+Oman,JavaScript / TypeScript,0.038462
+Oman,Other languages,0.0
+Oman,Statistics / math,0.153846
+Oman,ERP (SAP/Odoo/Oracle),0.076923
+Oman,Communication / teamwork,0.307692
+Oman,English required,0.153846
+Oman,Arabic required,0.076923
+Qatar,Generative AI / LLMs,0.1
+Qatar,AI (general),0.25
+Qatar,Machine learning,0.066667
+Qatar,Data analysis / BI,0.266667
+Qatar,Power BI,0.083333
+Qatar,Tableau,0.0
+Qatar,Big data / ETL,0.083333
+Qatar,Excel,0.05
+Qatar,SQL / databases,0.283333
+Qatar,Cloud (AWS/Azure/GCP),0.316667
+Qatar,Docker / Kubernetes,0.116667
+Qatar,Cybersecurity,0.266667
+Qatar,IoT,0.0
+Qatar,Robotics,0.0
+Qatar,Web (front/back-end),0.316667
+Qatar,Mobile apps,0.1
+Qatar,Git / version control,0.216667
+Qatar,Agile / Scrum,0.15
+Qatar,Testing / QA,0.216667
+Qatar,CI/CD / DevOps,0.183333
+Qatar,OOP / design,0.05
+Qatar,Networking,0.4
+Qatar,Embedded / hardware,0.016667
+Qatar,Linux / OS,0.266667
+Qatar,Python,0.183333
+Qatar,Java,0.1
+Qatar,C# / .NET,0.033333
+Qatar,C / C++,0.0
+Qatar,JavaScript / TypeScript,0.116667
+Qatar,Other languages,0.0
+Qatar,Statistics / math,0.05
+Qatar,ERP (SAP/Odoo/Oracle),0.133333
+Qatar,Communication / teamwork,0.283333
+Qatar,English required,0.2
+Qatar,Arabic required,0.1
+Saudi Arabia,Generative AI / LLMs,0.081081
+Saudi Arabia,AI (general),0.310811
+Saudi Arabia,Machine learning,0.121622
+Saudi Arabia,Data analysis / BI,0.297297
+Saudi Arabia,Power BI,0.054054
+Saudi Arabia,Tableau,0.0
+Saudi Arabia,Big data / ETL,0.067568
+Saudi Arabia,Excel,0.067568
+Saudi Arabia,SQL / databases,0.297297
+Saudi Arabia,Cloud (AWS/Azure/GCP),0.243243
+Saudi Arabia,Docker / Kubernetes,0.081081
+Saudi Arabia,Cybersecurity,0.297297
+Saudi Arabia,IoT,0.0
+Saudi Arabia,Robotics,0.027027
+Saudi Arabia,Web (front/back-end),0.162162
+Saudi Arabia,Mobile apps,0.027027
+Saudi Arabia,Git / version control,0.22973
+Saudi Arabia,Agile / Scrum,0.108108
+Saudi Arabia,Testing / QA,0.351351
+Saudi Arabia,CI/CD / DevOps,0.148649
+Saudi Arabia,OOP / design,0.027027
+Saudi Arabia,Networking,0.27027
+Saudi Arabia,Embedded / hardware,0.067568
+Saudi Arabia,Linux / OS,0.108108
+Saudi Arabia,Python,0.108108
+Saudi Arabia,Java,0.013514
+Saudi Arabia,C# / .NET,0.054054
+Saudi Arabia,C / C++,0.0
+Saudi Arabia,JavaScript / TypeScript,0.121622
+Saudi Arabia,Other languages,0.013514
+Saudi Arabia,Statistics / math,0.094595
+Saudi Arabia,ERP (SAP/Odoo/Oracle),0.148649
+Saudi Arabia,Communication / teamwork,0.310811
+Saudi Arabia,English required,0.108108
+Saudi Arabia,Arabic required,0.094595
+Tunisia,Generative AI / LLMs,0.1
+Tunisia,AI (general),0.271429
+Tunisia,Machine learning,0.085714
+Tunisia,Data analysis / BI,0.028571
+Tunisia,Power BI,0.0
+Tunisia,Tableau,0.014286
+Tunisia,Big data / ETL,0.057143
+Tunisia,Excel,0.014286
+Tunisia,SQL / databases,0.157143
+Tunisia,Cloud (AWS/Azure/GCP),0.042857
+Tunisia,Docker / Kubernetes,0.114286
+Tunisia,Cybersecurity,0.057143
+Tunisia,IoT,0.0
+Tunisia,Robotics,0.014286
+Tunisia,Web (front/back-end),0.328571
+Tunisia,Mobile apps,0.028571
+Tunisia,Git / version control,0.128571
+Tunisia,Agile / Scrum,0.028571
+Tunisia,Testing / QA,0.071429
+Tunisia,CI/CD / DevOps,0.085714
+Tunisia,OOP / design,0.014286
+Tunisia,Networking,0.257143
+Tunisia,Embedded / hardware,0.028571
+Tunisia,Linux / OS,0.128571
+Tunisia,Python,0.2
+Tunisia,Java,0.057143
+Tunisia,C# / .NET,0.042857
+Tunisia,C / C++,0.014286
+Tunisia,JavaScript / TypeScript,0.128571
+Tunisia,Other languages,0.0
+Tunisia,Statistics / math,0.0
+Tunisia,ERP (SAP/Odoo/Oracle),0.114286
+Tunisia,Communication / teamwork,0.085714
+Tunisia,English required,0.128571
+Tunisia,Arabic required,0.014286
+Turkey,Generative AI / LLMs,0.158416
+Turkey,AI (general),0.19802
+Turkey,Machine learning,0.069307
+Turkey,Data analysis / BI,0.128713
+Turkey,Power BI,0.039604
+Turkey,Tableau,0.0
+Turkey,Big data / ETL,0.019802
+Turkey,Excel,0.079208
+Turkey,SQL / databases,0.336634
+Turkey,Cloud (AWS/Azure/GCP),0.128713
+Turkey,Docker / Kubernetes,0.128713
+Turkey,Cybersecurity,0.267327
+Turkey,IoT,0.019802
+Turkey,Robotics,0.009901
+Turkey,Web (front/back-end),0.336634
+Turkey,Mobile apps,0.049505
+Turkey,Git / version control,0.207921
+Turkey,Agile / Scrum,0.128713
+Turkey,Testing / QA,0.168317
+Turkey,CI/CD / DevOps,0.108911
+Turkey,OOP / design,0.069307
+Turkey,Networking,0.49505
+Turkey,Embedded / hardware,0.049505
+Turkey,Linux / OS,0.277228
+Turkey,Python,0.168317
+Turkey,Java,0.039604
+Turkey,C# / .NET,0.138614
+Turkey,C / C++,0.049505
+Turkey,JavaScript / TypeScript,0.168317
+Turkey,Other languages,0.019802
+Turkey,Statistics / math,0.059406
+Turkey,ERP (SAP/Odoo/Oracle),0.138614
+Turkey,Communication / teamwork,0.613861
+Turkey,English required,0.386139
+Turkey,Arabic required,0.0
+UAE,Generative AI / LLMs,0.089474
+UAE,AI (general),0.221053
+UAE,Machine learning,0.078947
+UAE,Data analysis / BI,0.178947
+UAE,Power BI,0.063158
+UAE,Tableau,0.015789
+UAE,Big data / ETL,0.057895
+UAE,Excel,0.047368
+UAE,SQL / databases,0.205263
+UAE,Cloud (AWS/Azure/GCP),0.178947
+UAE,Docker / Kubernetes,0.068421
+UAE,Cybersecurity,0.242105
+UAE,IoT,0.015789
+UAE,Robotics,0.015789
+UAE,Web (front/back-end),0.294737
+UAE,Mobile apps,0.073684
+UAE,Git / version control,0.163158
+UAE,Agile / Scrum,0.052632
+UAE,Testing / QA,0.331579
+UAE,CI/CD / DevOps,0.115789
+UAE,OOP / design,0.068421
+UAE,Networking,0.389474
+UAE,Embedded / hardware,0.057895
+UAE,Linux / OS,0.236842
+UAE,Python,0.168421
+UAE,Java,0.057895
+UAE,C# / .NET,0.031579
+UAE,C / C++,0.021053
+UAE,JavaScript / TypeScript,0.168421
+UAE,Other languages,0.015789
+UAE,Statistics / math,0.052632
+UAE,ERP (SAP/Odoo/Oracle),0.105263
+UAE,Communication / teamwork,0.247368
+UAE,English required,0.110526
+UAE,Arabic required,0.057895

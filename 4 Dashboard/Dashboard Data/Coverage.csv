@@ -1,0 +1,505 @@
+ID,Short name,Country,Skill area,Coverage,Old coverage
+ADU,ADU,UAE,AI,Required,Required
+ADU,ADU,UAE,Machine Learning,Elective only,Required
+ADU,ADU,UAE,Data & Analytics,Not in plan,Not in plan
+ADU,ADU,UAE,Databases,Elective only,Not in plan
+ADU,ADU,UAE,Cybersecurity,Required,Required
+ADU,ADU,UAE,IoT,Required,Required
+ADU,ADU,UAE,Robotics,Not in plan,Not in plan
+ADU,ADU,UAE,Web & Mobile,Required,Required
+ADU,ADU,UAE,Software Engineering,Elective only,Required
+ADU,ADU,UAE,Networking,Required,Required
+ADU,ADU,UAE,Hardware & Embedded,Required,Required
+ADU,ADU,UAE,Systems (OS / Parallel),Required,Required
+ADU,ADU,UAE,Programming,Required,Required
+ADU,ADU,UAE,Math & Statistics,Required,Required
+AJU,Ajman,UAE,AI,Required,
+AJU,Ajman,UAE,Machine Learning,Required,
+AJU,Ajman,UAE,Data & Analytics,Required,
+AJU,Ajman,UAE,Databases,Required,
+AJU,Ajman,UAE,Cybersecurity,Required,
+AJU,Ajman,UAE,IoT,Not in plan,
+AJU,Ajman,UAE,Robotics,Not in plan,
+AJU,Ajman,UAE,Web & Mobile,Not in plan,
+AJU,Ajman,UAE,Software Engineering,Required,
+AJU,Ajman,UAE,Networking,Required,
+AJU,Ajman,UAE,Hardware & Embedded,Required,
+AJU,Ajman,UAE,Systems (OS / Parallel),Required,
+AJU,Ajman,UAE,Programming,Required,
+AJU,Ajman,UAE,Math & Statistics,Required,
+KU,Khalifa,UAE,AI,Required,Elective only
+KU,Khalifa,UAE,Machine Learning,Not in plan,Elective only
+KU,Khalifa,UAE,Data & Analytics,Required,Elective only
+KU,Khalifa,UAE,Databases,Not in plan,Required
+KU,Khalifa,UAE,Cybersecurity,Elective only,Elective only
+KU,Khalifa,UAE,IoT,Elective only,Elective only
+KU,Khalifa,UAE,Robotics,Not in plan,Elective only
+KU,Khalifa,UAE,Web & Mobile,Elective only,Elective only
+KU,Khalifa,UAE,Software Engineering,Required,Required
+KU,Khalifa,UAE,Networking,Required,Required
+KU,Khalifa,UAE,Hardware & Embedded,Required,Required
+KU,Khalifa,UAE,Systems (OS / Parallel),Required,Required
+KU,Khalifa,UAE,Programming,Required,Required
+KU,Khalifa,UAE,Math & Statistics,Required,Required
+UAEU,UAEU,UAE,AI,Required,Not in plan
+UAEU,UAEU,UAE,Machine Learning,Elective only,Not in plan
+UAEU,UAEU,UAE,Data & Analytics,Elective only,Not in plan
+UAEU,UAEU,UAE,Databases,Not in plan,Not in plan
+UAEU,UAEU,UAE,Cybersecurity,Required,Required
+UAEU,UAEU,UAE,IoT,Elective only,Elective only
+UAEU,UAEU,UAE,Robotics,Required,Not in plan
+UAEU,UAEU,UAE,Web & Mobile,Not in plan,Not in plan
+UAEU,UAEU,UAE,Software Engineering,Required,Required
+UAEU,UAEU,UAE,Networking,Required,Required
+UAEU,UAEU,UAE,Hardware & Embedded,Required,Required
+UAEU,UAEU,UAE,Systems (OS / Parallel),Required,Required
+UAEU,UAEU,UAE,Programming,Required,Required
+UAEU,UAEU,UAE,Math & Statistics,Required,Required
+AUC,AUC,Egypt,AI,Elective only,Elective only
+AUC,AUC,Egypt,Machine Learning,Elective only,Elective only
+AUC,AUC,Egypt,Data & Analytics,Elective only,Not in plan
+AUC,AUC,Egypt,Databases,Required,Required
+AUC,AUC,Egypt,Cybersecurity,Elective only,Elective only
+AUC,AUC,Egypt,IoT,Elective only,Elective only
+AUC,AUC,Egypt,Robotics,Not in plan,Not in plan
+AUC,AUC,Egypt,Web & Mobile,Elective only,Elective only
+AUC,AUC,Egypt,Software Engineering,Required,Required
+AUC,AUC,Egypt,Networking,Required,Required
+AUC,AUC,Egypt,Hardware & Embedded,Required,Required
+AUC,AUC,Egypt,Systems (OS / Parallel),Required,Required
+AUC,AUC,Egypt,Programming,Required,Required
+AUC,AUC,Egypt,Math & Statistics,Required,Required
+ASU,Ain Shams,Egypt,AI,Required,Required
+ASU,Ain Shams,Egypt,Machine Learning,Required,Elective only
+ASU,Ain Shams,Egypt,Data & Analytics,Elective only,Elective only
+ASU,Ain Shams,Egypt,Databases,Required,Required
+ASU,Ain Shams,Egypt,Cybersecurity,Required,Required
+ASU,Ain Shams,Egypt,IoT,Elective only,Elective only
+ASU,Ain Shams,Egypt,Robotics,Not in plan,Not in plan
+ASU,Ain Shams,Egypt,Web & Mobile,Required,Required
+ASU,Ain Shams,Egypt,Software Engineering,Required,Required
+ASU,Ain Shams,Egypt,Networking,Required,Required
+ASU,Ain Shams,Egypt,Hardware & Embedded,Required,Required
+ASU,Ain Shams,Egypt,Systems (OS / Parallel),Required,Required
+ASU,Ain Shams,Egypt,Programming,Required,Required
+ASU,Ain Shams,Egypt,Math & Statistics,Required,Required
+MU,Mansoura,Egypt,AI,Required,Required
+MU,Mansoura,Egypt,Machine Learning,Elective only,Elective only
+MU,Mansoura,Egypt,Data & Analytics,Elective only,Elective only
+MU,Mansoura,Egypt,Databases,Required,Required
+MU,Mansoura,Egypt,Cybersecurity,Elective only,Elective only
+MU,Mansoura,Egypt,IoT,Not in plan,Not in plan
+MU,Mansoura,Egypt,Robotics,Not in plan,Not in plan
+MU,Mansoura,Egypt,Web & Mobile,Required,Required
+MU,Mansoura,Egypt,Software Engineering,Elective only,Elective only
+MU,Mansoura,Egypt,Networking,Required,Required
+MU,Mansoura,Egypt,Hardware & Embedded,Required,Required
+MU,Mansoura,Egypt,Systems (OS / Parallel),Required,Required
+MU,Mansoura,Egypt,Programming,Required,Required
+MU,Mansoura,Egypt,Math & Statistics,Required,Required
+UoA,Anbar,Iraq,AI,Required,
+UoA,Anbar,Iraq,Machine Learning,Required,
+UoA,Anbar,Iraq,Data & Analytics,Not in plan,
+UoA,Anbar,Iraq,Databases,Required,
+UoA,Anbar,Iraq,Cybersecurity,Required,
+UoA,Anbar,Iraq,IoT,Elective only,
+UoA,Anbar,Iraq,Robotics,Not in plan,
+UoA,Anbar,Iraq,Web & Mobile,Required,
+UoA,Anbar,Iraq,Software Engineering,Required,
+UoA,Anbar,Iraq,Networking,Required,
+UoA,Anbar,Iraq,Hardware & Embedded,Required,
+UoA,Anbar,Iraq,Systems (OS / Parallel),Required,
+UoA,Anbar,Iraq,Programming,Required,
+UoA,Anbar,Iraq,Math & Statistics,Required,
+UoB,Baghdad,Iraq,AI,Required,Required
+UoB,Baghdad,Iraq,Machine Learning,Not in plan,Required
+UoB,Baghdad,Iraq,Data & Analytics,Not in plan,Not in plan
+UoB,Baghdad,Iraq,Databases,Required,Required
+UoB,Baghdad,Iraq,Cybersecurity,Required,Required
+UoB,Baghdad,Iraq,IoT,Required,Not in plan
+UoB,Baghdad,Iraq,Robotics,Not in plan,Required
+UoB,Baghdad,Iraq,Web & Mobile,Required,Not in plan
+UoB,Baghdad,Iraq,Software Engineering,Not in plan,Not in plan
+UoB,Baghdad,Iraq,Networking,Required,Required
+UoB,Baghdad,Iraq,Hardware & Embedded,Required,Required
+UoB,Baghdad,Iraq,Systems (OS / Parallel),Required,Required
+UoB,Baghdad,Iraq,Programming,Required,Required
+UoB,Baghdad,Iraq,Math & Statistics,Required,Required
+UoM,Mosul,Iraq,AI,Required,Required
+UoM,Mosul,Iraq,Machine Learning,Required,Required
+UoM,Mosul,Iraq,Data & Analytics,Not in plan,Not in plan
+UoM,Mosul,Iraq,Databases,Not in plan,Required
+UoM,Mosul,Iraq,Cybersecurity,Required,Required
+UoM,Mosul,Iraq,IoT,Not in plan,Not in plan
+UoM,Mosul,Iraq,Robotics,Not in plan,Not in plan
+UoM,Mosul,Iraq,Web & Mobile,Required,Not in plan
+UoM,Mosul,Iraq,Software Engineering,Not in plan,Required
+UoM,Mosul,Iraq,Networking,Required,Required
+UoM,Mosul,Iraq,Hardware & Embedded,Required,Required
+UoM,Mosul,Iraq,Systems (OS / Parallel),Required,Required
+UoM,Mosul,Iraq,Programming,Required,Required
+UoM,Mosul,Iraq,Math & Statistics,Required,Required
+TIU,Tishk,Iraq,AI,Elective only,
+TIU,Tishk,Iraq,Machine Learning,Not in plan,
+TIU,Tishk,Iraq,Data & Analytics,Elective only,
+TIU,Tishk,Iraq,Databases,Required,
+TIU,Tishk,Iraq,Cybersecurity,Elective only,
+TIU,Tishk,Iraq,IoT,Elective only,
+TIU,Tishk,Iraq,Robotics,Elective only,
+TIU,Tishk,Iraq,Web & Mobile,Elective only,
+TIU,Tishk,Iraq,Software Engineering,Required,
+TIU,Tishk,Iraq,Networking,Required,
+TIU,Tishk,Iraq,Hardware & Embedded,Required,
+TIU,Tishk,Iraq,Systems (OS / Parallel),Required,
+TIU,Tishk,Iraq,Programming,Required,
+TIU,Tishk,Iraq,Math & Statistics,Required,
+AAU,Al-Ahliyya,Jordan,AI,Required,Elective only
+AAU,Al-Ahliyya,Jordan,Machine Learning,Not in plan,Not in plan
+AAU,Al-Ahliyya,Jordan,Data & Analytics,Elective only,Elective only
+AAU,Al-Ahliyya,Jordan,Databases,Required,Required
+AAU,Al-Ahliyya,Jordan,Cybersecurity,Required,Required
+AAU,Al-Ahliyya,Jordan,IoT,Elective only,Elective only
+AAU,Al-Ahliyya,Jordan,Robotics,Not in plan,Not in plan
+AAU,Al-Ahliyya,Jordan,Web & Mobile,Required,Required
+AAU,Al-Ahliyya,Jordan,Software Engineering,Required,Required
+AAU,Al-Ahliyya,Jordan,Networking,Required,Required
+AAU,Al-Ahliyya,Jordan,Hardware & Embedded,Required,Required
+AAU,Al-Ahliyya,Jordan,Systems (OS / Parallel),Required,Required
+AAU,Al-Ahliyya,Jordan,Programming,Required,Required
+AAU,Al-Ahliyya,Jordan,Math & Statistics,Required,Required
+GJU,GJU,Jordan,AI,Required,Required
+GJU,GJU,Jordan,Machine Learning,Required,Required
+GJU,GJU,Jordan,Data & Analytics,Elective only,Not in plan
+GJU,GJU,Jordan,Databases,Required,Required
+GJU,GJU,Jordan,Cybersecurity,Required,Required
+GJU,GJU,Jordan,IoT,Elective only,Elective only
+GJU,GJU,Jordan,Robotics,Elective only,Elective only
+GJU,GJU,Jordan,Web & Mobile,Elective only,Elective only
+GJU,GJU,Jordan,Software Engineering,Elective only,Required
+GJU,GJU,Jordan,Networking,Required,Required
+GJU,GJU,Jordan,Hardware & Embedded,Required,Required
+GJU,GJU,Jordan,Systems (OS / Parallel),Required,Required
+GJU,GJU,Jordan,Programming,Required,Required
+GJU,GJU,Jordan,Math & Statistics,Required,Required
+UJ,UJ,Jordan,AI,Required,Required
+UJ,UJ,Jordan,Machine Learning,Elective only,Elective only
+UJ,UJ,Jordan,Data & Analytics,Elective only,Elective only
+UJ,UJ,Jordan,Databases,Required,Required
+UJ,UJ,Jordan,Cybersecurity,Required,Required
+UJ,UJ,Jordan,IoT,Elective only,Elective only
+UJ,UJ,Jordan,Robotics,Not in plan,Not in plan
+UJ,UJ,Jordan,Web & Mobile,Required,Required
+UJ,UJ,Jordan,Software Engineering,Required,Required
+UJ,UJ,Jordan,Networking,Required,Required
+UJ,UJ,Jordan,Hardware & Embedded,Required,Required
+UJ,UJ,Jordan,Systems (OS / Parallel),Required,Required
+UJ,UJ,Jordan,Programming,Required,Required
+UJ,UJ,Jordan,Math & Statistics,Required,Required
+YU,Yarmouk,Jordan,AI,Required,Required
+YU,Yarmouk,Jordan,Machine Learning,Required,Not in plan
+YU,Yarmouk,Jordan,Data & Analytics,Elective only,Elective only
+YU,Yarmouk,Jordan,Databases,Required,Required
+YU,Yarmouk,Jordan,Cybersecurity,Required,Required
+YU,Yarmouk,Jordan,IoT,Not in plan,Not in plan
+YU,Yarmouk,Jordan,Robotics,Not in plan,Not in plan
+YU,Yarmouk,Jordan,Web & Mobile,Required,Required
+YU,Yarmouk,Jordan,Software Engineering,Required,Required
+YU,Yarmouk,Jordan,Networking,Required,Required
+YU,Yarmouk,Jordan,Hardware & Embedded,Required,Required
+YU,Yarmouk,Jordan,Systems (OS / Parallel),Required,Required
+YU,Yarmouk,Jordan,Programming,Required,Required
+YU,Yarmouk,Jordan,Math & Statistics,Required,Required
+AUB,AUB,Lebanon,AI,Elective only,Elective only
+AUB,AUB,Lebanon,Machine Learning,Elective only,Elective only
+AUB,AUB,Lebanon,Data & Analytics,Elective only,Elective only
+AUB,AUB,Lebanon,Databases,Elective only,Required
+AUB,AUB,Lebanon,Cybersecurity,Elective only,Elective only
+AUB,AUB,Lebanon,IoT,Not in plan,Not in plan
+AUB,AUB,Lebanon,Robotics,Not in plan,Not in plan
+AUB,AUB,Lebanon,Web & Mobile,Elective only,Elective only
+AUB,AUB,Lebanon,Software Engineering,Required,Required
+AUB,AUB,Lebanon,Networking,Elective only,Elective only
+AUB,AUB,Lebanon,Hardware & Embedded,Required,Required
+AUB,AUB,Lebanon,Systems (OS / Parallel),Required,Required
+AUB,AUB,Lebanon,Programming,Required,Required
+AUB,AUB,Lebanon,Math & Statistics,Required,Required
+BAU,BAU,Lebanon,AI,Elective only,Elective only
+BAU,BAU,Lebanon,Machine Learning,Elective only,Not in plan
+BAU,BAU,Lebanon,Data & Analytics,Elective only,Elective only
+BAU,BAU,Lebanon,Databases,Required,Required
+BAU,BAU,Lebanon,Cybersecurity,Required,Required
+BAU,BAU,Lebanon,IoT,Elective only,Not in plan
+BAU,BAU,Lebanon,Robotics,Not in plan,Not in plan
+BAU,BAU,Lebanon,Web & Mobile,Required,Required
+BAU,BAU,Lebanon,Software Engineering,Required,Required
+BAU,BAU,Lebanon,Networking,Required,Required
+BAU,BAU,Lebanon,Hardware & Embedded,Required,Required
+BAU,BAU,Lebanon,Systems (OS / Parallel),Required,Required
+BAU,BAU,Lebanon,Programming,Required,Required
+BAU,BAU,Lebanon,Math & Statistics,Required,Required
+LAU,LAU,Lebanon,AI,Required,Elective only
+LAU,LAU,Lebanon,Machine Learning,Elective only,Elective only
+LAU,LAU,Lebanon,Data & Analytics,Elective only,Elective only
+LAU,LAU,Lebanon,Databases,Required,Required
+LAU,LAU,Lebanon,Cybersecurity,Elective only,Elective only
+LAU,LAU,Lebanon,IoT,Not in plan,Not in plan
+LAU,LAU,Lebanon,Robotics,Not in plan,Not in plan
+LAU,LAU,Lebanon,Web & Mobile,Elective only,Elective only
+LAU,LAU,Lebanon,Software Engineering,Required,Required
+LAU,LAU,Lebanon,Networking,Required,Required
+LAU,LAU,Lebanon,Hardware & Embedded,Required,Required
+LAU,LAU,Lebanon,Systems (OS / Parallel),Required,Required
+LAU,LAU,Lebanon,Programming,Required,Required
+LAU,LAU,Lebanon,Math & Statistics,Required,Required
+USJ,USJ,Lebanon,AI,Required,Elective only
+USJ,USJ,Lebanon,Machine Learning,Elective only,Elective only
+USJ,USJ,Lebanon,Data & Analytics,Elective only,Not in plan
+USJ,USJ,Lebanon,Databases,Required,Required
+USJ,USJ,Lebanon,Cybersecurity,Elective only,Not in plan
+USJ,USJ,Lebanon,IoT,Not in plan,Not in plan
+USJ,USJ,Lebanon,Robotics,Not in plan,Not in plan
+USJ,USJ,Lebanon,Web & Mobile,Required,Required
+USJ,USJ,Lebanon,Software Engineering,Required,Required
+USJ,USJ,Lebanon,Networking,Required,Required
+USJ,USJ,Lebanon,Hardware & Embedded,Required,Required
+USJ,USJ,Lebanon,Systems (OS / Parallel),Required,Required
+USJ,USJ,Lebanon,Programming,Required,Required
+USJ,USJ,Lebanon,Math & Statistics,Required,Required
+DU,Dhofar,Oman,AI,Required,Required
+DU,Dhofar,Oman,Machine Learning,Elective only,Elective only
+DU,Dhofar,Oman,Data & Analytics,Elective only,Elective only
+DU,Dhofar,Oman,Databases,Required,Required
+DU,Dhofar,Oman,Cybersecurity,Elective only,Elective only
+DU,Dhofar,Oman,IoT,Not in plan,Not in plan
+DU,Dhofar,Oman,Robotics,Not in plan,Not in plan
+DU,Dhofar,Oman,Web & Mobile,Elective only,Elective only
+DU,Dhofar,Oman,Software Engineering,Required,Required
+DU,Dhofar,Oman,Networking,Required,Required
+DU,Dhofar,Oman,Hardware & Embedded,Required,Required
+DU,Dhofar,Oman,Systems (OS / Parallel),Required,Required
+DU,Dhofar,Oman,Programming,Required,Required
+DU,Dhofar,Oman,Math & Statistics,Required,Required
+UNiz,Nizwa,Oman,AI,Required,
+UNiz,Nizwa,Oman,Machine Learning,Elective only,
+UNiz,Nizwa,Oman,Data & Analytics,Not in plan,
+UNiz,Nizwa,Oman,Databases,Required,
+UNiz,Nizwa,Oman,Cybersecurity,Elective only,
+UNiz,Nizwa,Oman,IoT,Not in plan,
+UNiz,Nizwa,Oman,Robotics,Elective only,
+UNiz,Nizwa,Oman,Web & Mobile,Elective only,
+UNiz,Nizwa,Oman,Software Engineering,Not in plan,
+UNiz,Nizwa,Oman,Networking,Required,
+UNiz,Nizwa,Oman,Hardware & Embedded,Required,
+UNiz,Nizwa,Oman,Systems (OS / Parallel),Required,
+UNiz,Nizwa,Oman,Programming,Required,
+UNiz,Nizwa,Oman,Math & Statistics,Required,
+SQU,SQU,Oman,AI,Elective only,Elective only
+SQU,SQU,Oman,Machine Learning,Elective only,Not in plan
+SQU,SQU,Oman,Data & Analytics,Not in plan,Not in plan
+SQU,SQU,Oman,Databases,Elective only,Elective only
+SQU,SQU,Oman,Cybersecurity,Elective only,Elective only
+SQU,SQU,Oman,IoT,Elective only,Not in plan
+SQU,SQU,Oman,Robotics,Elective only,Elective only
+SQU,SQU,Oman,Web & Mobile,Elective only,Elective only
+SQU,SQU,Oman,Software Engineering,Elective only,Elective only
+SQU,SQU,Oman,Networking,Required,Required
+SQU,SQU,Oman,Hardware & Embedded,Required,Required
+SQU,SQU,Oman,Systems (OS / Parallel),Elective only,Elective only
+SQU,SQU,Oman,Programming,Elective only,Required
+SQU,SQU,Oman,Math & Statistics,Required,Required
+SU,Sohar,Oman,AI,Required,Required
+SU,Sohar,Oman,Machine Learning,Not in plan,Not in plan
+SU,Sohar,Oman,Data & Analytics,Not in plan,Not in plan
+SU,Sohar,Oman,Databases,Not in plan,Not in plan
+SU,Sohar,Oman,Cybersecurity,Required,Required
+SU,Sohar,Oman,IoT,Not in plan,Not in plan
+SU,Sohar,Oman,Robotics,Not in plan,Not in plan
+SU,Sohar,Oman,Web & Mobile,Not in plan,Not in plan
+SU,Sohar,Oman,Software Engineering,Required,Required
+SU,Sohar,Oman,Networking,Required,Required
+SU,Sohar,Oman,Hardware & Embedded,Required,Required
+SU,Sohar,Oman,Systems (OS / Parallel),Required,Required
+SU,Sohar,Oman,Programming,Required,Required
+SU,Sohar,Oman,Math & Statistics,Required,Required
+CMUQ,CMU-Q,Qatar,AI,Elective only,
+CMUQ,CMU-Q,Qatar,Machine Learning,Elective only,
+CMUQ,CMU-Q,Qatar,Data & Analytics,Not in plan,
+CMUQ,CMU-Q,Qatar,Databases,Elective only,
+CMUQ,CMU-Q,Qatar,Cybersecurity,Elective only,
+CMUQ,CMU-Q,Qatar,IoT,Not in plan,
+CMUQ,CMU-Q,Qatar,Robotics,Elective only,
+CMUQ,CMU-Q,Qatar,Web & Mobile,Not in plan,
+CMUQ,CMU-Q,Qatar,Software Engineering,Elective only,
+CMUQ,CMU-Q,Qatar,Networking,Elective only,
+CMUQ,CMU-Q,Qatar,Hardware & Embedded,Elective only,
+CMUQ,CMU-Q,Qatar,Systems (OS / Parallel),Required,
+CMUQ,CMU-Q,Qatar,Programming,Required,
+CMUQ,CMU-Q,Qatar,Math & Statistics,Required,
+HBKU,HBKU,Qatar,AI,Elective only,Elective only
+HBKU,HBKU,Qatar,Machine Learning,Elective only,Not in plan
+HBKU,HBKU,Qatar,Data & Analytics,Elective only,Elective only
+HBKU,HBKU,Qatar,Databases,Not in plan,Not in plan
+HBKU,HBKU,Qatar,Cybersecurity,Elective only,Elective only
+HBKU,HBKU,Qatar,IoT,Not in plan,Not in plan
+HBKU,HBKU,Qatar,Robotics,Not in plan,Elective only
+HBKU,HBKU,Qatar,Web & Mobile,Not in plan,Not in plan
+HBKU,HBKU,Qatar,Software Engineering,Not in plan,Not in plan
+HBKU,HBKU,Qatar,Networking,Elective only,Elective only
+HBKU,HBKU,Qatar,Hardware & Embedded,Required,Required
+HBKU,HBKU,Qatar,Systems (OS / Parallel),Required,Required
+HBKU,HBKU,Qatar,Programming,Required,Required
+HBKU,HBKU,Qatar,Math & Statistics,Required,Required
+QU,QU,Qatar,AI,Elective only,Elective only
+QU,QU,Qatar,Machine Learning,Elective only,Elective only
+QU,QU,Qatar,Data & Analytics,Elective only,Elective only
+QU,QU,Qatar,Databases,Required,Required
+QU,QU,Qatar,Cybersecurity,Required,Required
+QU,QU,Qatar,IoT,Not in plan,Not in plan
+QU,QU,Qatar,Robotics,Not in plan,Not in plan
+QU,QU,Qatar,Web & Mobile,Required,Required
+QU,QU,Qatar,Software Engineering,Required,Required
+QU,QU,Qatar,Networking,Required,Required
+QU,QU,Qatar,Hardware & Embedded,Required,Required
+QU,QU,Qatar,Systems (OS / Parallel),Required,Required
+QU,QU,Qatar,Programming,Required,Required
+QU,QU,Qatar,Math & Statistics,Required,Required
+UDST,UDST,Qatar,AI,Required,
+UDST,UDST,Qatar,Machine Learning,Not in plan,
+UDST,UDST,Qatar,Data & Analytics,Required,
+UDST,UDST,Qatar,Databases,Required,
+UDST,UDST,Qatar,Cybersecurity,Required,
+UDST,UDST,Qatar,IoT,Not in plan,
+UDST,UDST,Qatar,Robotics,Not in plan,
+UDST,UDST,Qatar,Web & Mobile,Required,
+UDST,UDST,Qatar,Software Engineering,Required,
+UDST,UDST,Qatar,Networking,Required,
+UDST,UDST,Qatar,Hardware & Embedded,Not in plan,
+UDST,UDST,Qatar,Systems (OS / Parallel),Required,
+UDST,UDST,Qatar,Programming,Required,
+UDST,UDST,Qatar,Math & Statistics,Required,
+IAU,IAU,Saudi Arabia,AI,Required,
+IAU,IAU,Saudi Arabia,Machine Learning,Required,
+IAU,IAU,Saudi Arabia,Data & Analytics,Elective only,
+IAU,IAU,Saudi Arabia,Databases,Required,
+IAU,IAU,Saudi Arabia,Cybersecurity,Required,
+IAU,IAU,Saudi Arabia,IoT,Not in plan,
+IAU,IAU,Saudi Arabia,Robotics,Not in plan,
+IAU,IAU,Saudi Arabia,Web & Mobile,Required,
+IAU,IAU,Saudi Arabia,Software Engineering,Required,
+IAU,IAU,Saudi Arabia,Networking,Required,
+IAU,IAU,Saudi Arabia,Hardware & Embedded,Required,
+IAU,IAU,Saudi Arabia,Systems (OS / Parallel),Required,
+IAU,IAU,Saudi Arabia,Programming,Required,
+IAU,IAU,Saudi Arabia,Math & Statistics,Required,
+KAU,KAU,Saudi Arabia,AI,Required,Required
+KAU,KAU,Saudi Arabia,Machine Learning,Not in plan,Not in plan
+KAU,KAU,Saudi Arabia,Data & Analytics,Not in plan,Not in plan
+KAU,KAU,Saudi Arabia,Databases,Required,Required
+KAU,KAU,Saudi Arabia,Cybersecurity,Elective only,Elective only
+KAU,KAU,Saudi Arabia,IoT,Not in plan,Not in plan
+KAU,KAU,Saudi Arabia,Robotics,Not in plan,Not in plan
+KAU,KAU,Saudi Arabia,Web & Mobile,Elective only,Elective only
+KAU,KAU,Saudi Arabia,Software Engineering,Required,Required
+KAU,KAU,Saudi Arabia,Networking,Required,Required
+KAU,KAU,Saudi Arabia,Hardware & Embedded,Required,Required
+KAU,KAU,Saudi Arabia,Systems (OS / Parallel),Required,Required
+KAU,KAU,Saudi Arabia,Programming,Required,Required
+KAU,KAU,Saudi Arabia,Math & Statistics,Required,Required
+KFU,King Faisal,Saudi Arabia,AI,Required,Required
+KFU,King Faisal,Saudi Arabia,Machine Learning,Elective only,Elective only
+KFU,King Faisal,Saudi Arabia,Data & Analytics,Required,Required
+KFU,King Faisal,Saudi Arabia,Databases,Required,Required
+KFU,King Faisal,Saudi Arabia,Cybersecurity,Required,Required
+KFU,King Faisal,Saudi Arabia,IoT,Not in plan,Not in plan
+KFU,King Faisal,Saudi Arabia,Robotics,Not in plan,Not in plan
+KFU,King Faisal,Saudi Arabia,Web & Mobile,Required,Required
+KFU,King Faisal,Saudi Arabia,Software Engineering,Required,Required
+KFU,King Faisal,Saudi Arabia,Networking,Required,Required
+KFU,King Faisal,Saudi Arabia,Hardware & Embedded,Required,Required
+KFU,King Faisal,Saudi Arabia,Systems (OS / Parallel),Required,Required
+KFU,King Faisal,Saudi Arabia,Programming,Required,Required
+KFU,King Faisal,Saudi Arabia,Math & Statistics,Required,Required
+KKU,KKU,Saudi Arabia,AI,Required,Required
+KKU,KKU,Saudi Arabia,Machine Learning,Required,Required
+KKU,KKU,Saudi Arabia,Data & Analytics,Elective only,Elective only
+KKU,KKU,Saudi Arabia,Databases,Required,Required
+KKU,KKU,Saudi Arabia,Cybersecurity,Required,Required
+KKU,KKU,Saudi Arabia,IoT,Elective only,Elective only
+KKU,KKU,Saudi Arabia,Robotics,Elective only,Elective only
+KKU,KKU,Saudi Arabia,Web & Mobile,Required,Required
+KKU,KKU,Saudi Arabia,Software Engineering,Required,Required
+KKU,KKU,Saudi Arabia,Networking,Required,Required
+KKU,KKU,Saudi Arabia,Hardware & Embedded,Required,Required
+KKU,KKU,Saudi Arabia,Systems (OS / Parallel),Required,Required
+KKU,KKU,Saudi Arabia,Programming,Required,Required
+KKU,KKU,Saudi Arabia,Math & Statistics,Required,Required
+ENIT,ENIT,Tunisia,AI,Required,Required
+ENIT,ENIT,Tunisia,Machine Learning,Required,Elective only
+ENIT,ENIT,Tunisia,Data & Analytics,Required,Elective only
+ENIT,ENIT,Tunisia,Databases,Required,Required
+ENIT,ENIT,Tunisia,Cybersecurity,Required,Required
+ENIT,ENIT,Tunisia,IoT,Required,Required
+ENIT,ENIT,Tunisia,Robotics,Not in plan,Not in plan
+ENIT,ENIT,Tunisia,Web & Mobile,Required,Required
+ENIT,ENIT,Tunisia,Software Engineering,Required,Required
+ENIT,ENIT,Tunisia,Networking,Required,Required
+ENIT,ENIT,Tunisia,Hardware & Embedded,Required,Required
+ENIT,ENIT,Tunisia,Systems (OS / Parallel),Required,Required
+ENIT,ENIT,Tunisia,Programming,Required,Required
+ENIT,ENIT,Tunisia,Math & Statistics,Required,Required
+ENETCom,ENET'Com,Tunisia,AI,Required,Required
+ENETCom,ENET'Com,Tunisia,Machine Learning,Elective only,Elective only
+ENETCom,ENET'Com,Tunisia,Data & Analytics,Not in plan,Not in plan
+ENETCom,ENET'Com,Tunisia,Databases,Required,Required
+ENETCom,ENET'Com,Tunisia,Cybersecurity,Elective only,Elective only
+ENETCom,ENET'Com,Tunisia,IoT,Elective only,Elective only
+ENETCom,ENET'Com,Tunisia,Robotics,Required,Required
+ENETCom,ENET'Com,Tunisia,Web & Mobile,Required,Required
+ENETCom,ENET'Com,Tunisia,Software Engineering,Required,Required
+ENETCom,ENET'Com,Tunisia,Networking,Required,Required
+ENETCom,ENET'Com,Tunisia,Hardware & Embedded,Required,Required
+ENETCom,ENET'Com,Tunisia,Systems (OS / Parallel),Required,Required
+ENETCom,ENET'Com,Tunisia,Programming,Required,Required
+ENETCom,ENET'Com,Tunisia,Math & Statistics,Required,Required
+BIL,Bilkent,Turkey,AI,Required,
+BIL,Bilkent,Turkey,Machine Learning,Not in plan,
+BIL,Bilkent,Turkey,Data & Analytics,Not in plan,
+BIL,Bilkent,Turkey,Databases,Required,
+BIL,Bilkent,Turkey,Cybersecurity,Not in plan,
+BIL,Bilkent,Turkey,IoT,Not in plan,
+BIL,Bilkent,Turkey,Robotics,Not in plan,
+BIL,Bilkent,Turkey,Web & Mobile,Not in plan,
+BIL,Bilkent,Turkey,Software Engineering,Required,
+BIL,Bilkent,Turkey,Networking,Not in plan,
+BIL,Bilkent,Turkey,Hardware & Embedded,Required,
+BIL,Bilkent,Turkey,Systems (OS / Parallel),Required,
+BIL,Bilkent,Turkey,Programming,Required,
+BIL,Bilkent,Turkey,Math & Statistics,Required,
+BOUN,Boğaziçi,Turkey,AI,Elective only,Not in plan
+BOUN,Boğaziçi,Turkey,Machine Learning,Elective only,Not in plan
+BOUN,Boğaziçi,Turkey,Data & Analytics,Elective only,Not in plan
+BOUN,Boğaziçi,Turkey,Databases,Required,Required
+BOUN,Boğaziçi,Turkey,Cybersecurity,Elective only,Not in plan
+BOUN,Boğaziçi,Turkey,IoT,Not in plan,Not in plan
+BOUN,Boğaziçi,Turkey,Robotics,Elective only,Not in plan
+BOUN,Boğaziçi,Turkey,Web & Mobile,Not in plan,Not in plan
+BOUN,Boğaziçi,Turkey,Software Engineering,Required,Required
+BOUN,Boğaziçi,Turkey,Networking,Elective only,Not in plan
+BOUN,Boğaziçi,Turkey,Hardware & Embedded,Required,Required
+BOUN,Boğaziçi,Turkey,Systems (OS / Parallel),Required,Required
+BOUN,Boğaziçi,Turkey,Programming,Required,Required
+BOUN,Boğaziçi,Turkey,Math & Statistics,Required,Required
+ITU,ITU,Turkey,AI,Required,Elective only
+ITU,ITU,Turkey,Machine Learning,Required,Elective only
+ITU,ITU,Turkey,Data & Analytics,Required,Elective only
+ITU,ITU,Turkey,Databases,Required,Required
+ITU,ITU,Turkey,Cybersecurity,Elective only,Elective only
+ITU,ITU,Turkey,IoT,Not in plan,Not in plan
+ITU,ITU,Turkey,Robotics,Elective only,Elective only
+ITU,ITU,Turkey,Web & Mobile,Not in plan,Not in plan
+ITU,ITU,Turkey,Software Engineering,Required,Required
+ITU,ITU,Turkey,Networking,Elective only,Elective only
+ITU,ITU,Turkey,Hardware & Embedded,Required,Required
+ITU,ITU,Turkey,Systems (OS / Parallel),Required,Required
+ITU,ITU,Turkey,Programming,Required,Required
+ITU,ITU,Turkey,Math & Statistics,Required,Required

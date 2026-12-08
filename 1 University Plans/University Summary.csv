@@ -1,0 +1,37 @@
+﻿Country,University,Short name,ID,Has old plan,Verdict,Newly required,Required AI/Data courses old,Required AI/Data courses current,Adaptation score
+Egypt,Ain Shams University,Ain Shams,ASU,Yes,Some change,,1.0,2,50.0
+Egypt,American University in Cairo (AUC),AUC,AUC,Yes,No change,,0.0,0,0.0
+Egypt,Mansoura University,Mansoura,MU,Yes,No change,,1.0,1,0.0
+Iraq,Tishk International University (TIU),Tishk,TIU,No,No old plan,,,0,
+Iraq,University of Anbar,Anbar,UoA,No,No old plan,,,2,
+Iraq,University of Baghdad,Baghdad,UoB,Yes,Some change,Web & Mobile,2.0,2,50.0
+Iraq,University of Mosul,Mosul,UoM,Yes,Some change,Web & Mobile,3.0,2,50.0
+Jordan,Al-Ahliyya Amman University (AAU),Al-Ahliyya,AAU,Yes,Some change,AI,0.0,1,50.0
+Jordan,German Jordanian University (GJU),GJU,GJU,Yes,No change,,1.0,1,0.0
+Jordan,University of Jordan (UJ),UJ,UJ,Yes,No change,,1.0,1,0.0
+Jordan,Yarmouk University,Yarmouk,YU,Yes,Some change,,1.0,2,50.0
+Lebanon,American University of Beirut (AUB),AUB,AUB,Yes,No change,,0.0,0,0.0
+Lebanon,Beirut Arab University (BAU),BAU,BAU,Yes,No change,,0.0,0,0.0
+Lebanon,Lebanese American University (LAU),LAU,LAU,Yes,Big change,AI,0.0,2,100.0
+Lebanon,Saint Joseph University of Beirut (USJ),USJ,USJ,Yes,Some change,AI,0.0,1,50.0
+Oman,Dhofar University,Dhofar,DU,Yes,No change,,1.0,1,0.0
+Oman,Sultan Qaboos University (SQU),SQU,SQU,Yes,No change,,0.0,0,0.0
+Oman,Sohar University,Sohar,SU,Yes,No change,,2.0,2,0.0
+Oman,University of Nizwa,Nizwa,UNiz,No,No old plan,,,1,
+Qatar,Carnegie Mellon University in Qatar (CMU-Q),CMU-Q,CMUQ,No,No old plan,,,0,
+Qatar,Hamad Bin Khalifa University (HBKU),HBKU,HBKU,Yes,No change,,0.0,0,0.0
+Qatar,Qatar University (QU),QU,QU,Yes,No change,,0.0,0,0.0
+Qatar,University of Doha for Science and Technology (UDST),UDST,UDST,No,No old plan,,,1,
+Saudi Arabia,Imam Abdulrahman Bin Faisal University (IAU),IAU,IAU,No,No old plan,,,2,
+Saudi Arabia,King Abdulaziz University (KAU),KAU,KAU,Yes,No change,,1.0,1,0.0
+Saudi Arabia,King Faisal University (KFU),King Faisal,KFU,Yes,No change,,2.0,2,0.0
+Saudi Arabia,King Khalid University (KKU),KKU,KKU,Yes,No change,,2.0,2,0.0
+Tunisia,Université de Sfax – ENET'Com,ENET'Com,ENETCom,Yes,No change,,1.0,1,0.0
+Tunisia,Université de Tunis El Manar – ENIT,ENIT,ENIT,Yes,Big change,,2.0,6,100.0
+Turkey,Bilkent University,Bilkent,BIL,No,No old plan,,,1,
+Turkey,Boğaziçi University,Boğaziçi,BOUN,Yes,No change,,0.0,0,0.0
+Turkey,Istanbul Technical University (ITU),ITU,ITU,Yes,Big change,,0.0,2,100.0
+UAE,Abu Dhabi University (ADU),ADU,ADU,Yes,Some change,,2.0,3,50.0
+UAE,Ajman University,Ajman,AJU,No,No old plan,,,3,
+UAE,Khalifa University,Khalifa,KU,Yes,Some change,,0.0,1,50.0
+UAE,UAE University (UAEU),UAEU,UAEU,Yes,Some change,,0.0,1,50.0

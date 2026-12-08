@@ -1,0 +1,181 @@
+Country,Demand cut-off,Not-required rule,Ads counted,Gap,Label,Skills test,Change test,AI test
+Egypt,0.2,No university requires it,Entry/junior only,11.11111111111111,Partly outdated,Pass,Fail,Pass
+Iraq,0.2,No university requires it,Entry/junior only,12.5,Not enough ads,Pass,Pass,Pass
+Jordan,0.2,No university requires it,Entry/junior only,14.285714285714286,Partly outdated,Pass,Fail,Partial
+Lebanon,0.2,No university requires it,Entry/junior only,14.285714285714286,Partly outdated,Pass,Partial,Partial
+Oman,0.2,No university requires it,Entry/junior only,33.333333333333336,Partly outdated (hint),Partial,Fail,Pass
+Qatar,0.2,No university requires it,Entry/junior only,0.0,Partly outdated,Pass,Fail,Partial
+Saudi Arabia,0.2,No university requires it,Entry/junior only,0.0,Partly outdated,Pass,Fail,Pass
+Tunisia,0.2,No university requires it,Entry/junior only,0.0,Nearly keeping up,Pass,Pass,Partial
+Turkey,0.2,No university requires it,Entry/junior only,37.5,Partly outdated,Partial,Pass,Partial
+UAE,0.2,No university requires it,Entry/junior only,0.0,Keeping up,Pass,Pass,Pass
+Egypt,0.2,No university requires it,Entry/junior and not stated,11.11111111111111,Partly outdated,Pass,Fail,Pass
+Iraq,0.2,No university requires it,Entry/junior and not stated,12.5,Keeping up (hint),Pass,Pass,Pass
+Jordan,0.2,No university requires it,Entry/junior and not stated,12.5,Partly outdated,Pass,Fail,Pass
+Lebanon,0.2,No university requires it,Entry/junior and not stated,12.5,Nearly keeping up,Pass,Partial,Pass
+Oman,0.2,No university requires it,Entry/junior and not stated,28.571428571428573,Partly outdated,Pass,Fail,Pass
+Qatar,0.2,No university requires it,Entry/junior and not stated,0.0,Partly outdated,Pass,Fail,Partial
+Saudi Arabia,0.2,No university requires it,Entry/junior and not stated,0.0,Partly outdated,Pass,Fail,Pass
+Tunisia,0.2,No university requires it,Entry/junior and not stated,0.0,Nearly keeping up,Pass,Pass,Partial
+Turkey,0.2,No university requires it,Entry/junior and not stated,42.857142857142854,Partly outdated,Partial,Pass,Partial
+UAE,0.2,No university requires it,Entry/junior and not stated,0.0,Keeping up,Pass,Pass,Pass
+Egypt,0.2,Fewer than half require it,Entry/junior only,22.22222222222222,Partly outdated,Pass,Fail,Partial
+Iraq,0.2,Fewer than half require it,Entry/junior only,12.5,Not enough ads,Pass,Pass,Pass
+Jordan,0.2,Fewer than half require it,Entry/junior only,14.285714285714286,Partly outdated,Pass,Fail,Partial
+Lebanon,0.2,Fewer than half require it,Entry/junior only,14.285714285714286,Partly outdated,Pass,Partial,Partial
+Oman,0.2,Fewer than half require it,Entry/junior only,50.0,Outdated (hint),Fail,Fail,Partial
+Qatar,0.2,Fewer than half require it,Entry/junior only,22.22222222222222,Partly outdated,Pass,Fail,Partial
+Saudi Arabia,0.2,Fewer than half require it,Entry/junior only,14.285714285714286,Partly outdated,Pass,Fail,Partial
+Tunisia,0.2,Fewer than half require it,Entry/junior only,0.0,Nearly keeping up,Pass,Pass,Partial
+Turkey,0.2,Fewer than half require it,Entry/junior only,37.5,Partly outdated,Partial,Pass,Partial
+UAE,0.2,Fewer than half require it,Entry/junior only,22.22222222222222,Nearly keeping up,Pass,Pass,Partial
+Egypt,0.2,Fewer than half require it,Entry/junior and not stated,22.22222222222222,Partly outdated,Pass,Fail,Partial
+Iraq,0.2,Fewer than half require it,Entry/junior and not stated,12.5,Keeping up (hint),Pass,Pass,Pass
+Jordan,0.2,Fewer than half require it,Entry/junior and not stated,12.5,Partly outdated,Pass,Fail,Pass
+Lebanon,0.2,Fewer than half require it,Entry/junior and not stated,12.5,Nearly keeping up,Pass,Partial,Pass
+Oman,0.2,Fewer than half require it,Entry/junior and not stated,42.857142857142854,Outdated,Partial,Fail,Partial
+Qatar,0.2,Fewer than half require it,Entry/junior and not stated,22.22222222222222,Partly outdated,Pass,Fail,Partial
+Saudi Arabia,0.2,Fewer than half require it,Entry/junior and not stated,14.285714285714286,Partly outdated,Pass,Fail,Partial
+Tunisia,0.2,Fewer than half require it,Entry/junior and not stated,0.0,Nearly keeping up,Pass,Pass,Partial
+Turkey,0.2,Fewer than half require it,Entry/junior and not stated,42.857142857142854,Partly outdated,Partial,Pass,Partial
+UAE,0.2,Fewer than half require it,Entry/junior and not stated,22.22222222222222,Nearly keeping up,Pass,Pass,Partial
+Egypt,0.2,Not all require it,Entry/junior only,55.55555555555556,Outdated,Fail,Fail,Partial
+Iraq,0.2,Not all require it,Entry/junior only,62.5,Not enough ads,Fail,Pass,Partial
+Jordan,0.2,Not all require it,Entry/junior only,42.857142857142854,Outdated,Partial,Fail,Partial
+Lebanon,0.2,Not all require it,Entry/junior only,71.42857142857143,Outdated,Fail,Partial,Partial
+Oman,0.2,Not all require it,Entry/junior only,83.33333333333333,Outdated (hint),Fail,Fail,Partial
+Qatar,0.2,Not all require it,Entry/junior only,77.77777777777777,Outdated,Fail,Fail,Fail
+Saudi Arabia,0.2,Not all require it,Entry/junior only,28.571428571428573,Partly outdated,Pass,Fail,Partial
+Tunisia,0.2,Not all require it,Entry/junior only,0.0,Nearly keeping up,Pass,Pass,Partial
+Turkey,0.2,Not all require it,Entry/junior only,50.0,Partly outdated,Fail,Pass,Partial
+UAE,0.2,Not all require it,Entry/junior only,55.55555555555556,Partly outdated,Fail,Pass,Partial
+Egypt,0.2,Not all require it,Entry/junior and not stated,55.55555555555556,Outdated,Fail,Fail,Partial
+Iraq,0.2,Not all require it,Entry/junior and not stated,62.5,Partly outdated (hint),Fail,Pass,Partial
+Jordan,0.2,Not all require it,Entry/junior and not stated,37.5,Outdated,Partial,Fail,Partial
+Lebanon,0.2,Not all require it,Entry/junior and not stated,62.5,Outdated,Fail,Partial,Partial
+Oman,0.2,Not all require it,Entry/junior and not stated,85.71428571428571,Outdated,Fail,Fail,Partial
+Qatar,0.2,Not all require it,Entry/junior and not stated,77.77777777777777,Outdated,Fail,Fail,Fail
+Saudi Arabia,0.2,Not all require it,Entry/junior and not stated,28.571428571428573,Partly outdated,Pass,Fail,Partial
+Tunisia,0.2,Not all require it,Entry/junior and not stated,0.0,Nearly keeping up,Pass,Pass,Partial
+Turkey,0.2,Not all require it,Entry/junior and not stated,42.857142857142854,Partly outdated,Partial,Pass,Partial
+UAE,0.2,Not all require it,Entry/junior and not stated,55.55555555555556,Partly outdated,Fail,Pass,Partial
+Egypt,0.25,No university requires it,Entry/junior only,0.0,Partly outdated,Pass,Fail,Pass
+Iraq,0.25,No university requires it,Entry/junior only,12.5,Not enough ads,Pass,Pass,Pass
+Jordan,0.25,No university requires it,Entry/junior only,0.0,Partly outdated,Pass,Fail,Pass
+Lebanon,0.25,No university requires it,Entry/junior only,0.0,Nearly keeping up,Pass,Partial,Pass
+Oman,0.25,No university requires it,Entry/junior only,33.333333333333336,Partly outdated (hint),Partial,Fail,Pass
+Qatar,0.25,No university requires it,Entry/junior only,0.0,Partly outdated,Pass,Fail,Partial
+Saudi Arabia,0.25,No university requires it,Entry/junior only,0.0,Partly outdated,Pass,Fail,Pass
+Tunisia,0.25,No university requires it,Entry/junior only,0.0,Nearly keeping up,Pass,Pass,Partial
+Turkey,0.25,No university requires it,Entry/junior only,42.857142857142854,Partly outdated,Partial,Pass,Partial
+UAE,0.25,No university requires it,Entry/junior only,0.0,Keeping up,Pass,Pass,Pass
+Egypt,0.25,No university requires it,Entry/junior and not stated,0.0,Partly outdated,Pass,Fail,Pass
+Iraq,0.25,No university requires it,Entry/junior and not stated,16.666666666666668,Partly outdated (hint),Pass,Fail,Pass
+Jordan,0.25,No university requires it,Entry/junior and not stated,16.666666666666668,Partly outdated,Pass,Fail,Pass
+Lebanon,0.25,No university requires it,Entry/junior and not stated,14.285714285714286,Partly outdated,Pass,Partial,Partial
+Oman,0.25,No university requires it,Entry/junior and not stated,25.0,Partly outdated,Pass,Fail,Pass
+Qatar,0.25,No university requires it,Entry/junior and not stated,0.0,Partly outdated,Pass,Fail,Partial
+Saudi Arabia,0.25,No university requires it,Entry/junior and not stated,0.0,Partly outdated,Pass,Fail,Pass
+Tunisia,0.25,No university requires it,Entry/junior and not stated,0.0,Nearly keeping up,Pass,Pass,Partial
+Turkey,0.25,No university requires it,Entry/junior and not stated,50.0,Partly outdated,Fail,Pass,Partial
+UAE,0.25,No university requires it,Entry/junior and not stated,0.0,Nearly keeping up,Pass,Pass,Partial
+Egypt,0.25,Fewer than half require it,Entry/junior only,0.0,Partly outdated,Pass,Fail,Pass
+Iraq,0.25,Fewer than half require it,Entry/junior only,12.5,Not enough ads,Pass,Pass,Pass
+Jordan,0.25,Fewer than half require it,Entry/junior only,0.0,Partly outdated,Pass,Fail,Pass
+Lebanon,0.25,Fewer than half require it,Entry/junior only,0.0,Nearly keeping up,Pass,Partial,Pass
+Oman,0.25,Fewer than half require it,Entry/junior only,50.0,Outdated (hint),Fail,Fail,Partial
+Qatar,0.25,Fewer than half require it,Entry/junior only,22.22222222222222,Partly outdated,Pass,Fail,Partial
+Saudi Arabia,0.25,Fewer than half require it,Entry/junior only,16.666666666666668,Partly outdated,Pass,Fail,Pass
+Tunisia,0.25,Fewer than half require it,Entry/junior only,0.0,Nearly keeping up,Pass,Pass,Partial
+Turkey,0.25,Fewer than half require it,Entry/junior only,42.857142857142854,Partly outdated,Partial,Pass,Partial
+UAE,0.25,Fewer than half require it,Entry/junior only,25.0,Nearly keeping up,Pass,Pass,Partial
+Egypt,0.25,Fewer than half require it,Entry/junior and not stated,0.0,Partly outdated,Pass,Fail,Pass
+Iraq,0.25,Fewer than half require it,Entry/junior and not stated,16.666666666666668,Partly outdated (hint),Pass,Fail,Pass
+Jordan,0.25,Fewer than half require it,Entry/junior and not stated,16.666666666666668,Partly outdated,Pass,Fail,Pass
+Lebanon,0.25,Fewer than half require it,Entry/junior and not stated,14.285714285714286,Partly outdated,Pass,Partial,Partial
+Oman,0.25,Fewer than half require it,Entry/junior and not stated,50.0,Outdated,Fail,Fail,Partial
+Qatar,0.25,Fewer than half require it,Entry/junior and not stated,12.5,Partly outdated,Pass,Fail,Partial
+Saudi Arabia,0.25,Fewer than half require it,Entry/junior and not stated,16.666666666666668,Partly outdated,Pass,Fail,Pass
+Tunisia,0.25,Fewer than half require it,Entry/junior and not stated,0.0,Nearly keeping up,Pass,Pass,Partial
+Turkey,0.25,Fewer than half require it,Entry/junior and not stated,50.0,Partly outdated,Fail,Pass,Partial
+UAE,0.25,Fewer than half require it,Entry/junior and not stated,20.0,Nearly keeping up,Pass,Pass,Partial
+Egypt,0.25,Not all require it,Entry/junior only,33.333333333333336,Outdated,Partial,Fail,Partial
+Iraq,0.25,Not all require it,Entry/junior only,62.5,Not enough ads,Fail,Pass,Partial
+Jordan,0.25,Not all require it,Entry/junior only,40.0,Outdated,Partial,Fail,Partial
+Lebanon,0.25,Not all require it,Entry/junior only,66.66666666666667,Outdated,Fail,Partial,Partial
+Oman,0.25,Not all require it,Entry/junior only,83.33333333333333,Outdated (hint),Fail,Fail,Partial
+Qatar,0.25,Not all require it,Entry/junior only,77.77777777777777,Outdated,Fail,Fail,Fail
+Saudi Arabia,0.25,Not all require it,Entry/junior only,33.333333333333336,Outdated,Partial,Fail,Partial
+Tunisia,0.25,Not all require it,Entry/junior only,0.0,Nearly keeping up,Pass,Pass,Partial
+Turkey,0.25,Not all require it,Entry/junior only,42.857142857142854,Partly outdated,Partial,Pass,Partial
+UAE,0.25,Not all require it,Entry/junior only,50.0,Partly outdated,Fail,Pass,Partial
+Egypt,0.25,Not all require it,Entry/junior and not stated,42.857142857142854,Outdated,Partial,Fail,Partial
+Iraq,0.25,Not all require it,Entry/junior and not stated,66.66666666666667,Outdated (hint),Fail,Fail,Partial
+Jordan,0.25,Not all require it,Entry/junior and not stated,50.0,Outdated,Fail,Fail,Partial
+Lebanon,0.25,Not all require it,Entry/junior and not stated,71.42857142857143,Outdated,Fail,Partial,Partial
+Oman,0.25,Not all require it,Entry/junior and not stated,75.0,Outdated,Fail,Fail,Partial
+Qatar,0.25,Not all require it,Entry/junior and not stated,75.0,Outdated,Fail,Fail,Fail
+Saudi Arabia,0.25,Not all require it,Entry/junior and not stated,33.333333333333336,Outdated,Partial,Fail,Partial
+Tunisia,0.25,Not all require it,Entry/junior and not stated,0.0,Nearly keeping up,Pass,Pass,Partial
+Turkey,0.25,Not all require it,Entry/junior and not stated,50.0,Partly outdated,Fail,Pass,Partial
+UAE,0.25,Not all require it,Entry/junior and not stated,40.0,Partly outdated,Partial,Pass,Partial
+Egypt,0.3,No university requires it,Entry/junior only,0.0,Partly outdated,Pass,Fail,Pass
+Iraq,0.3,No university requires it,Entry/junior only,0.0,Not enough ads,Pass,Fail,Pass
+Jordan,0.3,No university requires it,Entry/junior only,0.0,Partly outdated,Pass,Fail,Pass
+Lebanon,0.3,No university requires it,Entry/junior only,0.0,Nearly keeping up,Pass,Partial,Pass
+Oman,0.3,No university requires it,Entry/junior only,0.0,Partly outdated (hint),Pass,Fail,Pass
+Qatar,0.3,No university requires it,Entry/junior only,0.0,Partly outdated,Pass,Fail,Partial
+Saudi Arabia,0.3,No university requires it,Entry/junior only,0.0,Partly outdated,Pass,Fail,Pass
+Tunisia,0.3,No university requires it,Entry/junior only,0.0,Keeping up,Pass,Pass,Pass
+Turkey,0.3,No university requires it,Entry/junior only,50.0,Partly outdated,Fail,Pass,Partial
+UAE,0.3,No university requires it,Entry/junior only,0.0,Keeping up,Pass,Pass,Pass
+Egypt,0.3,No university requires it,Entry/junior and not stated,0.0,Partly outdated,Pass,Fail,Pass
+Iraq,0.3,No university requires it,Entry/junior and not stated,0.0,Partly outdated (hint),Pass,Fail,Pass
+Jordan,0.3,No university requires it,Entry/junior and not stated,0.0,Partly outdated,Pass,Fail,Pass
+Lebanon,0.3,No university requires it,Entry/junior and not stated,0.0,Nearly keeping up,Pass,Partial,Pass
+Oman,0.3,No university requires it,Entry/junior and not stated,0.0,Partly outdated,Pass,Fail,Pass
+Qatar,0.3,No university requires it,Entry/junior and not stated,0.0,Partly outdated,Pass,Fail,Partial
+Saudi Arabia,0.3,No university requires it,Entry/junior and not stated,0.0,Partly outdated,Pass,Fail,Pass
+Tunisia,0.3,No university requires it,Entry/junior and not stated,0.0,Keeping up,Pass,Pass,Pass
+Turkey,0.3,No university requires it,Entry/junior and not stated,50.0,Partly outdated,Fail,Pass,Partial
+UAE,0.3,No university requires it,Entry/junior and not stated,0.0,Keeping up,Pass,Pass,Pass
+Egypt,0.3,Fewer than half require it,Entry/junior only,0.0,Partly outdated,Pass,Fail,Pass
+Iraq,0.3,Fewer than half require it,Entry/junior only,0.0,Not enough ads,Pass,Fail,Pass
+Jordan,0.3,Fewer than half require it,Entry/junior only,0.0,Partly outdated,Pass,Fail,Pass
+Lebanon,0.3,Fewer than half require it,Entry/junior only,0.0,Nearly keeping up,Pass,Partial,Pass
+Oman,0.3,Fewer than half require it,Entry/junior only,0.0,Partly outdated (hint),Pass,Fail,Pass
+Qatar,0.3,Fewer than half require it,Entry/junior only,25.0,Outdated,Pass,Fail,Fail
+Saudi Arabia,0.3,Fewer than half require it,Entry/junior only,33.333333333333336,Outdated,Partial,Fail,Partial
+Tunisia,0.3,Fewer than half require it,Entry/junior only,0.0,Keeping up,Pass,Pass,Pass
+Turkey,0.3,Fewer than half require it,Entry/junior only,50.0,Partly outdated,Fail,Pass,Partial
+UAE,0.3,Fewer than half require it,Entry/junior only,33.333333333333336,Partly outdated,Partial,Pass,Partial
+Egypt,0.3,Fewer than half require it,Entry/junior and not stated,0.0,Partly outdated,Pass,Fail,Pass
+Iraq,0.3,Fewer than half require it,Entry/junior and not stated,0.0,Partly outdated (hint),Pass,Fail,Pass
+Jordan,0.3,Fewer than half require it,Entry/junior and not stated,0.0,Partly outdated,Pass,Fail,Pass
+Lebanon,0.3,Fewer than half require it,Entry/junior and not stated,0.0,Nearly keeping up,Pass,Partial,Pass
+Oman,0.3,Fewer than half require it,Entry/junior and not stated,0.0,Partly outdated,Pass,Fail,Pass
+Qatar,0.3,Fewer than half require it,Entry/junior and not stated,0.0,Partly outdated,Pass,Fail,Partial
+Saudi Arabia,0.3,Fewer than half require it,Entry/junior and not stated,25.0,Partly outdated,Pass,Fail,Pass
+Tunisia,0.3,Fewer than half require it,Entry/junior and not stated,0.0,Keeping up,Pass,Pass,Pass
+Turkey,0.3,Fewer than half require it,Entry/junior and not stated,50.0,Partly outdated,Fail,Pass,Partial
+UAE,0.3,Fewer than half require it,Entry/junior and not stated,25.0,Nearly keeping up,Pass,Pass,Partial
+Egypt,0.3,Not all require it,Entry/junior only,40.0,Outdated,Partial,Fail,Partial
+Iraq,0.3,Not all require it,Entry/junior only,50.0,Not enough ads,Fail,Fail,Partial
+Jordan,0.3,Not all require it,Entry/junior only,50.0,Outdated,Fail,Fail,Partial
+Lebanon,0.3,Not all require it,Entry/junior only,60.0,Outdated,Fail,Partial,Partial
+Oman,0.3,Not all require it,Entry/junior only,50.0,Outdated (hint),Fail,Fail,Partial
+Qatar,0.3,Not all require it,Entry/junior only,75.0,Outdated,Fail,Fail,Fail
+Saudi Arabia,0.3,Not all require it,Entry/junior only,33.333333333333336,Outdated,Partial,Fail,Partial
+Tunisia,0.3,Not all require it,Entry/junior only,0.0,Keeping up,Pass,Pass,Pass
+Turkey,0.3,Not all require it,Entry/junior only,50.0,Partly outdated,Fail,Pass,Partial
+UAE,0.3,Not all require it,Entry/junior only,66.66666666666667,Partly outdated,Fail,Pass,Partial
+Egypt,0.3,Not all require it,Entry/junior and not stated,40.0,Outdated,Partial,Fail,Partial
+Iraq,0.3,Not all require it,Entry/junior and not stated,50.0,Outdated (hint),Fail,Fail,Partial
+Jordan,0.3,Not all require it,Entry/junior and not stated,40.0,Outdated,Partial,Fail,Partial
+Lebanon,0.3,Not all require it,Entry/junior and not stated,66.66666666666667,Outdated,Fail,Partial,Partial
+Oman,0.3,Not all require it,Entry/junior and not stated,50.0,Outdated,Fail,Fail,Partial
+Qatar,0.3,Not all require it,Entry/junior and not stated,100.0,Outdated,Fail,Fail,Fail
+Saudi Arabia,0.3,Not all require it,Entry/junior and not stated,25.0,Partly outdated,Pass,Fail,Pass
+Tunisia,0.3,Not all require it,Entry/junior and not stated,0.0,Keeping up,Pass,Pass,Pass
+Turkey,0.3,Not all require it,Entry/junior and not stated,50.0,Partly outdated,Fail,Pass,Partial
+UAE,0.3,Not all require it,Entry/junior and not stated,50.0,Partly outdated,Fail,Pass,Partial

@@ -1,0 +1,36 @@
+Skill,Skill area,AI score,Task coverage,Automation share,Has AI score,Note
+Generative AI / LLMs,AI,,,,0,No matching O*NET task
+AI (general),AI,,,,0,No matching O*NET task
+Machine learning,Machine Learning,,,,0,No matching O*NET task
+Data analysis / BI,Data & Analytics,45.31,0.8,0.5663,1,
+Power BI,Data & Analytics,39.49,0.7,0.5642,1,
+Tableau,Data & Analytics,50.32,1.0,0.5032,1,
+Big data / ETL,Data & Analytics,30.03,0.4,0.7507,1,
+Excel,Data & Analytics,48.15,1.0,0.4815,1,
+SQL / databases,Databases,32.82,0.5333,0.6154,1,
+Cloud (AWS/Azure/GCP),Cloud,,,,0,No matching O*NET task
+Docker / Kubernetes,Cloud,,,,0,No matching O*NET task
+Cybersecurity,Cybersecurity,36.89,0.6,0.6148,1,
+IoT,IoT,,,,0,No matching O*NET task
+Robotics,Robotics,,,,0,No matching O*NET task
+Web (front/back-end),Web & Mobile,38.46,0.7333,0.5244,1,
+Mobile apps,Web & Mobile,,,,0,No matching O*NET task
+Git / version control,Software Engineering,19.76,0.3333,0.5928,1,
+Agile / Scrum,Software Engineering,0.0,0.25,0.0,1,
+Testing / QA,Software Engineering,42.39,0.4667,0.9084,1,
+CI/CD / DevOps,Software Engineering,,,,0,No matching O*NET task
+OOP / design,Software Engineering,36.57,0.7857,0.4654,1,
+Networking,Networking,46.86,0.6,0.7811,1,
+Embedded / hardware,Hardware & Embedded,27.25,0.3,0.9084,1,
+Linux / OS,Systems (OS / Parallel),36.73,0.5,0.7346,1,
+Python,Programming,55.03,0.8,0.6879,1,
+Java,Programming,65.99,0.9,0.7332,1,
+C# / .NET,Programming,65.99,0.9,0.7332,1,
+C / C++,Programming,49.14,0.7,0.702,1,
+JavaScript / TypeScript,Programming,28.51,0.5,0.5701,1,
+Other languages,Programming,60.32,0.8,0.7539,1,
+Statistics / math,Math & Statistics,52.39,1.0,0.5239,1,
+ERP (SAP/Odoo/Oracle),ERP / Business systems,48.43,0.7,0.6918,1,
+Communication / teamwork,Projects & Professional,21.79,0.4545,0.4795,1,
+English required,Language,,,,0,Not a work task
+Arabic required,Language,,,,0,Not a work task

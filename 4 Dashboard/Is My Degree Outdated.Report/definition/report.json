@@ -1,0 +1,41 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/report/3.4.0/schema.json",
+  "themeCollection": {},
+  "resourcePackages": [
+    {
+      "name": "RegisteredResources",
+      "type": "RegisteredResources",
+      "items": [
+        {
+          "name": "bg_official_1_730291884600.png",
+          "path": "bg_official_1_730291884600.png",
+          "type": "Image"
+        },
+        {
+          "name": "bg_official_2_730291884601.png",
+          "path": "bg_official_2_730291884601.png",
+          "type": "Image"
+        },
+        {
+          "name": "bg_official_3_730291884602.png",
+          "path": "bg_official_3_730291884602.png",
+          "type": "Image"
+        },
+        {
+          "name": "bg_official_4_730291884603.png",
+          "path": "bg_official_4_730291884603.png",
+          "type": "Image"
+        }
+      ]
+    }
+  ],
+  "settings": {
+    "useStylableVisualContainerHeader": true,
+    "exportDataMode": "AllowSummarized",
+    "defaultDrillFilterOtherVisuals": true,
+    "allowChangeFilterTypes": true,
+    "useEnhancedTooltips": false,
+    "filterPaneHiddenInEditMode": true
+  },
+  "linguisticSchemaSyncVersion": 2
+}

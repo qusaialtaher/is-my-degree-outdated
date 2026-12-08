@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "Is My Degree Outdated"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "c016d05d-1f75-4386-99fb-d300ff358dad"
+  }
+}

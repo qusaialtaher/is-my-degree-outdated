@@ -1,0 +1,1748 @@
+{
+  "compatibilityLevel": 1606,
+  "model": {
+    "annotations": [
+      {
+        "name": "__PBI_TimeIntelligenceEnabled",
+        "value": "0"
+      },
+      {
+        "name": "PBI_QueryOrder",
+        "value": "[\"DataFolder\", \"Country\", \"SkillArea\", \"AreaCountry\", \"Coverage\", \"University\", \"Skill\", \"SkillCountry\", \"Role\", \"Ads\", \"AIUse\", \"StressRuns\"]"
+      },
+      {
+        "name": "PBI_ProTooling",
+        "value": "[\"DevMode\"]"
+      }
+    ],
+    "culture": "en-US",
+    "cultures": [
+      {
+        "name": "en-US",
+        "linguisticMetadata": {
+          "content": {
+            "Entities": {
+              "aiuse.name": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "AIUse",
+                    "ConceptualProperty": "Name"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Country": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "country.country": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Country",
+                    "ConceptualProperty": "Country"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Country": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "skillarea.area": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "SkillArea",
+                    "ConceptualProperty": "Area"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Skill area": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "table_measures.ai_test_cell": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "_Measures",
+                    "ConceptualProperty": "AI test cell"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "AI ready": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "table_measures.ai_use_svg": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "_Measures",
+                    "ConceptualProperty": "AI use svg"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Share using AI": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "table_measures.area_ai": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "_Measures",
+                    "ConceptualProperty": "Area AI"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "AI score": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "table_measures.area_req_share": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "_Measures",
+                    "ConceptualProperty": "Area req share"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Degrees requiring it": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "table_measures.change_test_cell": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "_Measures",
+                    "ConceptualProperty": "Change test cell"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Changed since the AI boom": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "table_measures.data_dot": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "_Measures",
+                    "ConceptualProperty": "Data dot"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Data": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "table_measures.grid_share": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "_Measures",
+                    "ConceptualProperty": "Grid share"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Share of ads asking": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "table_measures.job_chart_svg": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "_Measures",
+                    "ConceptualProperty": "Job chart svg"
+                  }
+                },
+                "State": "Generated"
+              },
+              "table_measures.learn_first": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "_Measures",
+                    "ConceptualProperty": "Learn first"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Skill areas most degrees there skip": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "table_measures.learn_on_your_own": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "_Measures",
+                    "ConceptualProperty": "Learn on your own"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Tools at least 1 in 5 ads ask for": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "table_measures.required_words": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "_Measures",
+                    "ConceptualProperty": "Required words"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Universities requiring it": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "table_measures.result": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "_Measures",
+                    "ConceptualProperty": "Result"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Result": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "table_measures.skills_test_cell": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "_Measures",
+                    "ConceptualProperty": "Skills test cell"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Skills match": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              }
+            },
+            "Language": "en-US",
+            "Version": "2.0.0"
+          },
+          "contentType": "json"
+        }
+      }
+    ],
+    "dataAccessOptions": {
+      "legacyRedirects": true,
+      "returnErrorValuesAsNull": true
+    },
+    "defaultPowerBIDataSourceVersion": "powerBI_V3",
+    "expressions": [
+      {
+        "name": "DataFolder",
+        "annotations": [
+          {
+            "name": "PBI_ResultType",
+            "value": "Text"
+          }
+        ],
+        "expression": "\"C:\\Users\\qusai\\OneDrive\\Desktop\\Project Portfolio - Is My Degree Outdated\\4 Dashboard\\Dashboard Data\\\" meta [IsParameterQuery = true, Type = \"Text\", IsParameterQueryRequired = true]",
+        "kind": "m",
+        "lineageTag": "c01940a0-6453-4357-8e7d-0a5d7c02c39b"
+      }
+    ],
+    "relationships": [
+      {
+        "name": "8882c900-93cc-4f94-a8f8-b916aaf05fa7",
+        "fromColumn": "Country",
+        "fromTable": "AreaCountry",
+        "toColumn": "Country",
+        "toTable": "Country"
+      },
+      {
+        "name": "34af80e2-b037-495d-86a7-b9272986bd33",
+        "fromColumn": "Country",
+        "fromTable": "SkillCountry",
+        "toColumn": "Country",
+        "toTable": "Country"
+      },
+      {
+        "name": "13be0898-ef83-4c4c-a618-7c7d8cc274e2",
+        "fromColumn": "Country",
+        "fromTable": "University",
+        "toColumn": "Country",
+        "toTable": "Country"
+      },
+      {
+        "name": "16f8fd11-bd4c-436f-ab89-51285f09869a",
+        "fromColumn": "Country",
+        "fromTable": "Ads",
+        "toColumn": "Country",
+        "toTable": "Country"
+      },
+      {
+        "name": "5e1a876d-e9c4-48f0-bb85-e0f6bc539b05",
+        "fromColumn": "Country",
+        "fromTable": "StressRuns",
+        "toColumn": "Country",
+        "toTable": "Country"
+      },
+      {
+        "name": "ba914419-6d2f-4bc1-9913-bd50f95ff3a3",
+        "fromColumn": "Country",
+        "fromTable": "Coverage",
+        "toColumn": "Country",
+        "toTable": "Country"
+      },
+      {
+        "name": "6503cf00-39f2-41cd-83a6-f77475aeb069",
+        "fromColumn": "Skill area",
+        "fromTable": "AreaCountry",
+        "toColumn": "Skill area",
+        "toTable": "SkillArea"
+      },
+      {
+        "name": "eae84b0d-bd82-49c7-b7d4-979342ec5c90",
+        "fromColumn": "Skill area",
+        "fromTable": "Coverage",
+        "toColumn": "Skill area",
+        "toTable": "SkillArea"
+      },
+      {
+        "name": "9cc152c8-8e8b-48ca-960e-299f4fcd4741",
+        "fromColumn": "Skill area",
+        "fromTable": "Skill",
+        "toColumn": "Skill area",
+        "toTable": "SkillArea"
+      },
+      {
+        "name": "630664b9-9230-4a58-a46a-6e8360418d35",
+        "fromColumn": "Skill",
+        "fromTable": "SkillCountry",
+        "toColumn": "Skill",
+        "toTable": "Skill"
+      },
+      {
+        "name": "66a08122-e3a9-4ac8-b2e9-fa71c69cd8c0",
+        "fromColumn": "Role",
+        "fromTable": "Ads",
+        "toColumn": "Role",
+        "toTable": "Role"
+      }
+    ],
+    "sourceQueryCulture": "en-US",
+    "tables": [
+      {
+        "name": "Country",
+        "columns": [
+          {
+            "name": "Country",
+            "dataType": "string",
+            "lineageTag": "98c97622-1fd6-4ab3-aa25-16eea1a776bf",
+            "sortByColumn": "Result order",
+            "sourceColumn": "Country",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Ads entry/junior",
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "3a32162e-cbf0-48fc-89fb-b150e4fb1ffa",
+            "sourceColumn": "Ads entry/junior",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Ads incl. not stated",
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "baed3410-d60a-42b9-85ca-7056614f1a8e",
+            "sourceColumn": "Ads incl. not stated",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Claude use index",
+            "dataType": "double",
+            "lineageTag": "5f7303bf-602c-4642-8b79-97a705bb0f95",
+            "sourceColumn": "Claude use index",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Claude use rank",
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "a1bb334f-1f21-4271-8240-18ac0e0e87b6",
+            "sourceColumn": "Claude use rank",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Claude used for work %",
+            "dataType": "double",
+            "lineageTag": "8ee8ae2b-2304-4eb2-b5bc-750e1945e82c",
+            "sourceColumn": "Claude used for work %",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Claude used for coursework %",
+            "dataType": "double",
+            "lineageTag": "68b9d64a-c70a-4210-84c2-6547b974cad5",
+            "sourceColumn": "Claude used for coursework %",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Label",
+            "dataType": "string",
+            "lineageTag": "86acd64a-dd6f-4204-a621-e8b55358dfd8",
+            "sourceColumn": "Label",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Gap",
+            "dataType": "double",
+            "formatString": "0",
+            "lineageTag": "270a5647-b6fb-44e6-b569-e965706d0d36",
+            "sourceColumn": "Gap",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Wanted areas",
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "99a47868-0799-4265-b8fe-9fa00e8f22f3",
+            "sourceColumn": "Wanted areas",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Not required areas",
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "fa6ae7a2-e1f4-474a-b3ed-ec2984132544",
+            "sourceColumn": "Not required areas",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Not required list",
+            "dataType": "string",
+            "lineageTag": "758b0f3b-c236-4145-8e1c-9633e68c307b",
+            "sourceColumn": "Not required list",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Adaptation",
+            "dataType": "double",
+            "lineageTag": "5961e667-dc23-4ad0-80f9-6ff461f69808",
+            "sourceColumn": "Adaptation",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Universities",
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "f968a6c7-ffea-4102-bac1-874797f57842",
+            "sourceColumn": "Universities",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Universities with old plan",
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "11d3b273-c012-4a5a-8881-a1df51164633",
+            "sourceColumn": "Universities with old plan",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "How sure",
+            "dataType": "string",
+            "lineageTag": "73f5ad4d-6f38-4185-a918-581a5a390d87",
+            "sourceColumn": "How sure",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Same label runs",
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "4e2fcc1f-405a-451f-908e-fd296be80af4",
+            "sourceColumn": "Same label runs",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Labels seen",
+            "dataType": "string",
+            "lineageTag": "f15ab3c8-24be-4e70-a7cd-7f05f7779e9c",
+            "sourceColumn": "Labels seen",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Change text",
+            "dataType": "string",
+            "lineageTag": "86fd2286-4c2e-4501-a4ed-6c1cc3b3e3c3",
+            "sourceColumn": "Change text",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Learn first",
+            "dataType": "string",
+            "lineageTag": "c43fa392-ec12-4c78-a913-ad4b9dce2525",
+            "sourceColumn": "Learn first",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Learn on your own",
+            "dataType": "string",
+            "lineageTag": "505cfeac-69a9-404a-8723-ebe2e100c770",
+            "sourceColumn": "Learn on your own",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Future-proof areas",
+            "dataType": "string",
+            "lineageTag": "501c512f-ad82-4fd0-a607-6cf3b97b52d3",
+            "sourceColumn": "Future-proof areas",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Future-proof count",
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "54cb3982-77d9-471b-8b51-0e3cb49c6214",
+            "sourceColumn": "Future-proof count",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Label without Naukrigulf",
+            "dataType": "string",
+            "lineageTag": "0cffc138-7260-4ad1-9a56-4e273b05f449",
+            "sourceColumn": "Label without Naukrigulf",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Skills test",
+            "dataType": "string",
+            "lineageTag": "c61b5091-b493-4471-a920-2f38b3472d75",
+            "sourceColumn": "Skills test",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Change test",
+            "dataType": "string",
+            "lineageTag": "f4429cd0-e447-4917-8bf6-a1acd9df81b3",
+            "sourceColumn": "Change test",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "AI test",
+            "dataType": "string",
+            "lineageTag": "0b94d142-e812-4669-9107-eff43ae735fc",
+            "sourceColumn": "AI test",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Universities requiring AI",
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "8123c53c-0721-426d-912b-8ef1897288ae",
+            "sourceColumn": "Universities requiring AI",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "AI taught",
+            "dataType": "string",
+            "lineageTag": "65151b6b-1c80-4bbf-8539-301ffb64e340",
+            "sourceColumn": "AI taught",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Safer areas wanted",
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "a1e7ce57-405d-4687-a54c-e30efc0b64cb",
+            "sourceColumn": "Safer areas wanted",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Label before AI test",
+            "dataType": "string",
+            "lineageTag": "99d185cd-95ac-485e-bec4-00ef52ec7501",
+            "sourceColumn": "Label before AI test",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Result order",
+            "dataType": "int64",
+            "expression": [
+              "VAR p = SWITCH ( Country[Skills test], \"Pass\", 2, \"Partial\", 1, 0 ) + SWITCH ( Country[Change test], \"Pass\", 2, \"Partial\", 1, 0 ) + SWITCH ( Country[AI test], \"Pass\", 2, \"Partial\", 1, 0 )",
+              "RETURN IF ( Country[Label] = \"Not enough ads\", 99999, 10000 * ( 6 - p ) - Country[Ads entry/junior] )"
+            ],
+            "isDataTypeInferred": true,
+            "isHidden": true,
+            "lineageTag": "356706bb-9a0a-42cf-a03e-7dd3d1bd7728",
+            "summarizeBy": "none",
+            "type": "calculated"
+          },
+          {
+            "name": "AI user share",
+            "dataType": "double",
+            "lineageTag": "3acbac34-2740-4332-ae76-d80fe1145f8a",
+            "sourceColumn": "AI user share",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "4ad68799-bccc-42df-8554-37044757d082",
+        "partitions": [
+          {
+            "name": "Country",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(DataFolder & \"Country.csv\"), [Delimiter = \",\", Columns = 32, Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),",
+                "    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),",
+                "    Typed = Table.TransformColumns(Promoted, {{\"Country\", each if _ = \"\" then null else _, type nullable text}, {\"Ads entry/junior\", each if _ = \"\" then null else Int64.From(Number.FromText(_, \"en-US\")), Int64.Type}, {\"Ads incl. not stated\", each if _ = \"\" then null else Int64.From(Number.FromText(_, \"en-US\")), Int64.Type}, {\"Claude use index\", each if _ = \"\" then null else Number.FromText(_, \"en-US\"), type nullable number}, {\"Claude use rank\", each if _ = \"\" then null else Int64.From(Number.FromText(_, \"en-US\")), Int64.Type}, {\"Claude used for work %\", each if _ = \"\" then null else Number.FromText(_, \"en-US\"), type nullable number}, {\"Claude used for coursework %\", each if _ = \"\" then null else Number.FromText(_, \"en-US\"), type nullable number}, {\"Label\", each if _ = \"\" then null else _, type nullable text}, {\"Gap\", each if _ = \"\" then null else Number.FromText(_, \"en-US\"), type nullable number}, {\"Wanted areas\", each if _ = \"\" then null else Int64.From(Number.FromText(_, \"en-US\")), Int64.Type}, {\"Not required areas\", each if _ = \"\" then null else Int64.From(Number.FromText(_, \"en-US\")), Int64.Type}, {\"Not required list\", each if _ = \"\" then null else _, type nullable text}, {\"Adaptation\", each if _ = \"\" then null else Number.FromText(_, \"en-US\"), type nullable number}, {\"Universities\", each if _ = \"\" then null else Int64.From(Number.FromText(_, \"en-US\")), Int64.Type}, {\"Universities with old plan\", each if _ = \"\" then null else Int64.From(Number.FromText(_, \"en-US\")), Int64.Type}, {\"How sure\", each if _ = \"\" then null else _, type nullable text}, {\"Same label runs\", each if _ = \"\" then null else Int64.From(Number.FromText(_, \"en-US\")), Int64.Type}, {\"Labels seen\", each if _ = \"\" then null else _, type nullable text}, {\"Change text\", each if _ = \"\" then null else _, type nullable text}, {\"Learn first\", each if _ = \"\" then null else _, type nullable text}, {\"Learn on your own\", each if _ = \"\" then null else _, type nullable text}, {\"Future-proof areas\", each if _ = \"\" then null else _, type nullable text}, {\"Future-proof count\", each if _ = \"\" then null else Int64.From(Number.FromText(_, \"en-US\")), Int64.Type}, {\"Label without Naukrigulf\", each if _ = \"\" then null else _, type nullable text}, {\"Skills test\", each if _ = \"\" then null else _, type nullable text}, {\"Change test\", each if _ = \"\" then null else _, type nullable text}, {\"AI test\", each if _ = \"\" then null else _, type nullable text}, {\"Universities requiring AI\", each if _ = \"\" then null else Int64.From(Number.FromText(_, \"en-US\")), Int64.Type}, {\"AI taught\", each if _ = \"\" then null else _, type nullable text}, {\"Safer areas wanted\", each if _ = \"\" then null else Int64.From(Number.FromText(_, \"en-US\")), Int64.Type}, {\"Label before AI test\", each if _ = \"\" then null else _, type nullable text}, {\"AI user share\", each if _ = \"\" then null else Number.FromText(_, \"en-US\"), type nullable number}})",
+                "in",
+                "    Typed"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "SkillArea",
+        "columns": [
+          {
+            "name": "Skill area",
+            "dataType": "string",
+            "lineageTag": "3003f1ca-75a9-4741-a64f-ec2cf6875965",
+            "sourceColumn": "Skill area",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Area AI score",
+            "dataType": "double",
+            "lineageTag": "aa8e6e6e-9993-412e-9393-aeddd901ecc9",
+            "sourceColumn": "Area AI score",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Area order",
+            "dataType": "int64",
+            "expression": "SWITCH ( SkillArea[Skill area], \"Web & Mobile\", 1, \"Data & Analytics\", 2, \"Cybersecurity\", 3, \"Networking\", 4, \"AI\", 5, \"Software Engineering\", 6, \"Databases\", 7, \"Programming\", 8, \"Systems (OS / Parallel)\", 9, 99 )",
+            "isDataTypeInferred": true,
+            "isHidden": true,
+            "lineageTag": "ba0b2121-00f6-4849-8b3a-5a847057db8d",
+            "summarizeBy": "none",
+            "type": "calculated"
+          },
+          {
+            "name": "Area",
+            "dataType": "string",
+            "expression": "SWITCH ( SkillArea[Skill area], \"Software Engineering\", \"Software engineering\", \"Web & Mobile\", \"Web and mobile\", \"Cybersecurity\", \"Cybersecurity\", \"Data & Analytics\", \"Data and analytics\", \"Systems (OS / Parallel)\", \"Operating systems\", \"Math & Statistics\", \"Math and stats\", \"Hardware & Embedded\", \"Hardware\", \"Machine Learning\", \"Machine learning\", \"AI\", \"AI\", \"Databases\", \"Databases\", \"IoT\", \"IoT\", \"Robotics\", \"Robotics\", \"Networking\", \"Networking\", \"Programming\", \"Programming\", SkillArea[Skill area] )",
+            "isDataTypeInferred": true,
+            "lineageTag": "4be30b7d-915f-4871-91d0-f7c052c6d1bd",
+            "sortByColumn": "Area order",
+            "summarizeBy": "none",
+            "type": "calculated"
+          }
+        ],
+        "lineageTag": "7a07d5b4-5a51-46d8-9df3-6e2c398c2029",
+        "partitions": [
+          {
+            "name": "SkillArea",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(DataFolder & \"SkillArea.csv\"), [Delimiter = \",\", Columns = 2, Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),",
+                "    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),",
+                "    Typed = Table.TransformColumns(Promoted, {{\"Skill area\", each if _ = \"\" then null else _, type nullable text}, {\"Area AI score\", each if _ = \"\" then null else Number.FromText(_, \"en-US\"), type nullable number}})",
+                "in",
+                "    Typed"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "AreaCountry",
+        "columns": [
+          {
+            "name": "Country",
+            "dataType": "string",
+            "lineageTag": "1d233fb7-42d0-491e-990a-589c9dce54e0",
+            "sourceColumn": "Country",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Skill area",
+            "dataType": "string",
+            "lineageTag": "b6c6fdb0-6621-4d28-b287-68d78e002b0e",
+            "sourceColumn": "Skill area",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Demand entry/junior",
+            "dataType": "double",
+            "formatString": "0%",
+            "lineageTag": "656b9bbe-0b9e-4e01-a1b7-030d1772a5b5",
+            "sourceColumn": "Demand entry/junior",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Demand incl. not stated",
+            "dataType": "double",
+            "formatString": "0%",
+            "lineageTag": "562cde11-17d2-45e4-bf8d-e14c7ac796f8",
+            "sourceColumn": "Demand incl. not stated",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Universities requiring",
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "b22a44cc-a557-4fee-b039-1cac19d13e40",
+            "sourceColumn": "Universities requiring",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Universities elective only",
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "5fe2674c-998f-4d24-a4d1-b7ceaf30fc11",
+            "sourceColumn": "Universities elective only",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Universities",
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "e9cdaf06-b21f-4b4e-8b48-a6bc27473e53",
+            "sourceColumn": "Universities",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Required text",
+            "dataType": "string",
+            "lineageTag": "779a44a3-10bc-4ddf-8090-04770a08e412",
+            "sourceColumn": "Required text",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Wanted",
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "ebb88267-a019-4dde-ad6d-83be6c08a0b1",
+            "sourceColumn": "Wanted",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Status",
+            "dataType": "string",
+            "lineageTag": "064152d4-3300-4301-acdc-a989dd7d57f3",
+            "sourceColumn": "Status",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "4eba6666-763a-4c6b-b26b-3e6313d85d41",
+        "partitions": [
+          {
+            "name": "AreaCountry",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(DataFolder & \"AreaCountry.csv\"), [Delimiter = \",\", Columns = 10, Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),",
+                "    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),",
+                "    Typed = Table.TransformColumns(Promoted, {{\"Country\", each if _ = \"\" then null else _, type nullable text}, {\"Skill area\", each if _ = \"\" then null else _, type nullable text}, {\"Demand entry/junior\", each if _ = \"\" then null else Number.FromText(_, \"en-US\"), type nullable number}, {\"Demand incl. not stated\", each if _ = \"\" then null else Number.FromText(_, \"en-US\"), type nullable number}, {\"Universities requiring\", each if _ = \"\" then null else Int64.From(Number.FromText(_, \"en-US\")), Int64.Type}, {\"Universities elective only\", each if _ = \"\" then null else Int64.From(Number.FromText(_, \"en-US\")), Int64.Type}, {\"Universities\", each if _ = \"\" then null else Int64.From(Number.FromText(_, \"en-US\")), Int64.Type}, {\"Required text\", each if _ = \"\" then null else _, type nullable text}, {\"Wanted\", each if _ = \"\" then null else Int64.From(Number.FromText(_, \"en-US\")), Int64.Type}, {\"Status\", each if _ = \"\" then null else _, type nullable text}})",
+                "in",
+                "    Typed"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Coverage",
+        "columns": [
+          {
+            "name": "ID",
+            "dataType": "string",
+            "lineageTag": "3e4240d8-2c42-48a2-bde2-9153e48a60f6",
+            "sourceColumn": "ID",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Short name",
+            "dataType": "string",
+            "lineageTag": "67ddc5bb-ef19-4092-b790-fec490417faf",
+            "sourceColumn": "Short name",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Country",
+            "dataType": "string",
+            "lineageTag": "c2016b46-b44a-4a6c-b80c-5e0f0f447b37",
+            "sourceColumn": "Country",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Skill area",
+            "dataType": "string",
+            "lineageTag": "0fef36c1-99e9-4dfb-acf5-48d68a3b689a",
+            "sourceColumn": "Skill area",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Coverage",
+            "dataType": "string",
+            "lineageTag": "4fad7076-dd82-4f96-a8cf-42b0ed98bda0",
+            "sourceColumn": "Coverage",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Old coverage",
+            "dataType": "string",
+            "lineageTag": "587eec88-89c4-4d89-94b8-cbf3c74c5057",
+            "sourceColumn": "Old coverage",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "7d701784-2fef-48d1-a14d-9e6e972ee922",
+        "partitions": [
+          {
+            "name": "Coverage",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(DataFolder & \"Coverage.csv\"), [Delimiter = \",\", Columns = 6, Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),",
+                "    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),",
+                "    Typed = Table.TransformColumns(Promoted, {{\"ID\", each if _ = \"\" then null else _, type nullable text}, {\"Short name\", each if _ = \"\" then null else _, type nullable text}, {\"Country\", each if _ = \"\" then null else _, type nullable text}, {\"Skill area\", each if _ = \"\" then null else _, type nullable text}, {\"Coverage\", each if _ = \"\" then null else _, type nullable text}, {\"Old coverage\", each if _ = \"\" then null else _, type nullable text}})",
+                "in",
+                "    Typed"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "University",
+        "columns": [
+          {
+            "name": "Country",
+            "dataType": "string",
+            "lineageTag": "433fe6a0-39d9-4355-b73b-296dd6105c86",
+            "sourceColumn": "Country",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "University",
+            "dataType": "string",
+            "lineageTag": "ab8eafaf-261e-4dc1-924f-7bfd75b6b7c2",
+            "sourceColumn": "University",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Short name",
+            "dataType": "string",
+            "lineageTag": "e8de939e-a3db-4450-ba8a-d9538d340a03",
+            "sourceColumn": "Short name",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "ID",
+            "dataType": "string",
+            "lineageTag": "8681d750-6762-47d9-a3a2-431005a6427b",
+            "sourceColumn": "ID",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Has old plan",
+            "dataType": "string",
+            "lineageTag": "bba0d67c-187b-4eeb-84a1-7283bb8e89cc",
+            "sourceColumn": "Has old plan",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Verdict",
+            "dataType": "string",
+            "lineageTag": "df9af1b7-9b97-4c8c-b1ca-8f21d4843deb",
+            "sourceColumn": "Verdict",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Newly required",
+            "dataType": "string",
+            "lineageTag": "35a06c63-1eea-4fa9-8223-6e425f6b562a",
+            "sourceColumn": "Newly required",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Required AI/Data courses old",
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "613d7659-8eb1-4ed9-9f58-a479fce83818",
+            "sourceColumn": "Required AI/Data courses old",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Required AI/Data courses current",
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "e7f011e2-3034-49cf-8eef-85be2887a085",
+            "sourceColumn": "Required AI/Data courses current",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Adaptation score",
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "4d7cb42e-9294-4682-9f29-7bf1105fb34e",
+            "sourceColumn": "Adaptation score",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "a66dc5c6-2eda-4594-bf54-17ef13b3140e",
+        "partitions": [
+          {
+            "name": "University",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(DataFolder & \"University.csv\"), [Delimiter = \",\", Columns = 10, Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),",
+                "    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),",
+                "    Typed = Table.TransformColumns(Promoted, {{\"Country\", each if _ = \"\" then null else _, type nullable text}, {\"University\", each if _ = \"\" then null else _, type nullable text}, {\"Short name\", each if _ = \"\" then null else _, type nullable text}, {\"ID\", each if _ = \"\" then null else _, type nullable text}, {\"Has old plan\", each if _ = \"\" then null else _, type nullable text}, {\"Verdict\", each if _ = \"\" then null else _, type nullable text}, {\"Newly required\", each if _ = \"\" then null else _, type nullable text}, {\"Required AI/Data courses old\", each if _ = \"\" then null else Int64.From(Number.FromText(_, \"en-US\")), Int64.Type}, {\"Required AI/Data courses current\", each if _ = \"\" then null else Int64.From(Number.FromText(_, \"en-US\")), Int64.Type}, {\"Adaptation score\", each if _ = \"\" then null else Int64.From(Number.FromText(_, \"en-US\")), Int64.Type}})",
+                "in",
+                "    Typed"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Skill",
+        "columns": [
+          {
+            "name": "Skill",
+            "dataType": "string",
+            "lineageTag": "babf7f9a-f10a-42a3-bbd2-5f47300cf692",
+            "sourceColumn": "Skill",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Skill area",
+            "dataType": "string",
+            "lineageTag": "56f84a48-3855-4e2f-a3c2-d611e168bc0a",
+            "sourceColumn": "Skill area",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "AI score",
+            "dataType": "double",
+            "formatString": "0",
+            "lineageTag": "650e4259-2a01-4369-9e7c-6b64645591ee",
+            "sourceColumn": "AI score",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Task coverage",
+            "dataType": "double",
+            "formatString": "0%",
+            "lineageTag": "ce529072-d912-4977-b583-258910ff051c",
+            "sourceColumn": "Task coverage",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Automation share",
+            "dataType": "double",
+            "formatString": "0%",
+            "lineageTag": "b5b153f9-6333-41e3-85cb-0cc51ec2184c",
+            "sourceColumn": "Automation share",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Has AI score",
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "76c321ea-4e49-4471-981b-3b65e3ef4dd6",
+            "sourceColumn": "Has AI score",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Note",
+            "dataType": "string",
+            "lineageTag": "659452a3-071f-441c-9150-bc2ce524c00a",
+            "sourceColumn": "Note",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Skill name",
+            "dataType": "string",
+            "expression": "SWITCH ( Skill[Skill], \"SQL / databases\", \"SQL\", \"Web (front/back-end)\", \"Web development\", \"Cloud (AWS/Azure/GCP)\", \"Cloud\", \"Docker / Kubernetes\", \"Docker/Kubernetes\", \"CI/CD / DevOps\", \"DevOps\", \"Git / version control\", \"Git\", \"Linux / OS\", \"Linux\", \"C# / .NET\", \"C#\", \"C / C++\", \"C and C++\", \"ERP (SAP/Odoo/Oracle)\", \"ERP systems\", \"Data analysis / BI\", \"Data analysis\", \"Testing / QA\", \"Testing\", \"OOP / design\", \"Object-oriented design\", \"Big data / ETL\", \"Big data\", \"JavaScript / TypeScript\", \"JavaScript\", \"Embedded / hardware\", \"Embedded systems\", \"Communication / teamwork\", \"Communication\", \"Agile / Scrum\", \"Agile\", \"Statistics / math\", \"Statistics\", \"Generative AI / LLMs\", \"Generative AI\", \"AI (general)\", \"AI\", \"Other languages\", \"Other languages\", Skill[Skill] )",
+            "isDataTypeInferred": true,
+            "lineageTag": "a279e5a7-650a-4711-9632-3d18f120bc09",
+            "summarizeBy": "none",
+            "type": "calculated"
+          }
+        ],
+        "lineageTag": "913e3f03-c6fc-401c-b9a1-14d31783f769",
+        "partitions": [
+          {
+            "name": "Skill",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(DataFolder & \"Skill.csv\"), [Delimiter = \",\", Columns = 7, Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),",
+                "    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),",
+                "    Typed = Table.TransformColumns(Promoted, {{\"Skill\", each if _ = \"\" then null else _, type nullable text}, {\"Skill area\", each if _ = \"\" then null else _, type nullable text}, {\"AI score\", each if _ = \"\" then null else Number.FromText(_, \"en-US\"), type nullable number}, {\"Task coverage\", each if _ = \"\" then null else Number.FromText(_, \"en-US\"), type nullable number}, {\"Automation share\", each if _ = \"\" then null else Number.FromText(_, \"en-US\"), type nullable number}, {\"Has AI score\", each if _ = \"\" then null else Int64.From(Number.FromText(_, \"en-US\")), Int64.Type}, {\"Note\", each if _ = \"\" then null else _, type nullable text}})",
+                "in",
+                "    Typed"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "SkillCountry",
+        "columns": [
+          {
+            "name": "Country",
+            "dataType": "string",
+            "lineageTag": "ef8e9393-7dcc-4de7-86f1-8cbb3aa5000b",
+            "sourceColumn": "Country",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Skill",
+            "dataType": "string",
+            "lineageTag": "074b00ab-1d4a-4f35-bc60-dd2a5836a64b",
+            "sourceColumn": "Skill",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Share entry/junior",
+            "dataType": "double",
+            "formatString": "0%",
+            "lineageTag": "10e26c1e-e399-442d-a0c9-5cd9cc28f16b",
+            "sourceColumn": "Share entry/junior",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "291922df-6a8b-4398-b6bd-e62df2c93832",
+        "partitions": [
+          {
+            "name": "SkillCountry",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(DataFolder & \"SkillCountry.csv\"), [Delimiter = \",\", Columns = 3, Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),",
+                "    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),",
+                "    Typed = Table.TransformColumns(Promoted, {{\"Country\", each if _ = \"\" then null else _, type nullable text}, {\"Skill\", each if _ = \"\" then null else _, type nullable text}, {\"Share entry/junior\", each if _ = \"\" then null else Number.FromText(_, \"en-US\"), type nullable number}})",
+                "in",
+                "    Typed"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Role",
+        "columns": [
+          {
+            "name": "Role",
+            "dataType": "string",
+            "lineageTag": "2d65f1f8-d166-4b1e-8455-52e53362faa6",
+            "sourceColumn": "Role",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Claude usage %",
+            "dataType": "double",
+            "lineageTag": "861d13d8-dc12-4346-9a6f-14d7e33ee58e",
+            "sourceColumn": "Claude usage %",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Task coverage",
+            "dataType": "double",
+            "formatString": "0%",
+            "lineageTag": "283417d7-c1dd-46e7-9313-9d8d3e43508a",
+            "sourceColumn": "Task coverage",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Automation share 2026",
+            "dataType": "double",
+            "formatString": "0%",
+            "lineageTag": "2f8fd1dc-39d1-4cbf-86e0-4e200ff33660",
+            "sourceColumn": "Automation share 2026",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Automation share 2025",
+            "dataType": "double",
+            "formatString": "0%",
+            "lineageTag": "83bbab13-fab5-44c4-b53b-395cf61c56f4",
+            "sourceColumn": "Automation share 2025",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Anthropic exposure",
+            "dataType": "double",
+            "lineageTag": "470860cb-e00b-4ff0-931b-c4f4492010a3",
+            "sourceColumn": "Anthropic exposure",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Microsoft score",
+            "dataType": "double",
+            "lineageTag": "d09b8b7e-42d2-4c92-b1d6-ceac0db37a9a",
+            "sourceColumn": "Microsoft score",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "GPTs-are-GPTs score",
+            "dataType": "double",
+            "lineageTag": "50c3893b-f53f-43d8-953a-20d2fe96c67c",
+            "sourceColumn": "GPTs-are-GPTs score",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "ILO 2025 score",
+            "dataType": "double",
+            "lineageTag": "6f72f30e-3cf6-4d3c-8777-73331e3e0f97",
+            "sourceColumn": "ILO 2025 score",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Average rank",
+            "dataType": "double",
+            "lineageTag": "3a1418d9-7e64-49d1-af92-193a987c881a",
+            "sourceColumn": "Average rank",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Job",
+            "dataType": "string",
+            "expression": "SWITCH ( Role[Role], \"Data analyst / BI\", \"Data analyst\", \"Data / ML / AI engineer\", \"Data or AI engineer\", \"Network / cloud / DevOps\", \"Network and cloud\", \"Embedded / hardware\", \"Hardware and embedded\", Role[Role] )",
+            "isDataTypeInferred": true,
+            "lineageTag": "5300b173-4127-42e2-b5c8-5bc7933cc16a",
+            "sortByColumn": "Job order",
+            "summarizeBy": "none",
+            "type": "calculated"
+          },
+          {
+            "name": "Job order",
+            "dataType": "int64",
+            "expression": "RANKX ( ALL ( Role ), Role[Anthropic exposure] + Role[Microsoft score] + Role[GPTs-are-GPTs score] + Role[ILO 2025 score], , DESC, Dense )",
+            "isDataTypeInferred": true,
+            "isHidden": true,
+            "lineageTag": "70162c1a-cc81-4d8c-b54d-23b7ee27603c",
+            "summarizeBy": "none",
+            "type": "calculated"
+          }
+        ],
+        "lineageTag": "cd581426-6876-4491-985a-7a46e84d1966",
+        "partitions": [
+          {
+            "name": "Role",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(DataFolder & \"Role.csv\"), [Delimiter = \",\", Columns = 10, Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),",
+                "    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),",
+                "    Typed = Table.TransformColumns(Promoted, {{\"Role\", each if _ = \"\" then null else _, type nullable text}, {\"Claude usage %\", each if _ = \"\" then null else Number.FromText(_, \"en-US\"), type nullable number}, {\"Task coverage\", each if _ = \"\" then null else Number.FromText(_, \"en-US\"), type nullable number}, {\"Automation share 2026\", each if _ = \"\" then null else Number.FromText(_, \"en-US\"), type nullable number}, {\"Automation share 2025\", each if _ = \"\" then null else Number.FromText(_, \"en-US\"), type nullable number}, {\"Anthropic exposure\", each if _ = \"\" then null else Number.FromText(_, \"en-US\"), type nullable number}, {\"Microsoft score\", each if _ = \"\" then null else Number.FromText(_, \"en-US\"), type nullable number}, {\"GPTs-are-GPTs score\", each if _ = \"\" then null else Number.FromText(_, \"en-US\"), type nullable number}, {\"ILO 2025 score\", each if _ = \"\" then null else Number.FromText(_, \"en-US\"), type nullable number}, {\"Average rank\", each if _ = \"\" then null else Number.FromText(_, \"en-US\"), type nullable number}})",
+                "in",
+                "    Typed"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Ads",
+        "columns": [
+          {
+            "name": "Ad ID",
+            "dataType": "string",
+            "lineageTag": "eadfab7c-e30d-48c1-a4f4-247acbe7a139",
+            "sourceColumn": "Ad ID",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Country",
+            "dataType": "string",
+            "lineageTag": "5aa2f0f9-fd28-465f-9a8a-6c5e68c29322",
+            "sourceColumn": "Country",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Job board",
+            "dataType": "string",
+            "lineageTag": "fc58ab2b-8056-48de-af25-b74e0584445b",
+            "sourceColumn": "Job board",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Role",
+            "dataType": "string",
+            "lineageTag": "7a5e8fff-11eb-44fc-96cb-9ed348a38162",
+            "sourceColumn": "Role",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Level",
+            "dataType": "string",
+            "lineageTag": "7e468274-6974-409d-9117-428dff6c76d2",
+            "sourceColumn": "Level",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Date posted",
+            "annotations": [
+              {
+                "name": "UnderlyingDateTimeDataType",
+                "value": "Date"
+              }
+            ],
+            "dataType": "dateTime",
+            "formatString": "yyyy-mm-dd",
+            "lineageTag": "3914d6ef-8a58-4fdd-b57e-fbd4f7cc4ee6",
+            "sourceColumn": "Date posted",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "0db1d7e2-3fee-4cb6-9e1d-29a53c000f8f",
+        "partitions": [
+          {
+            "name": "Ads",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(DataFolder & \"Ads.csv\"), [Delimiter = \",\", Columns = 6, Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),",
+                "    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),",
+                "    Typed = Table.TransformColumns(Promoted, {{\"Ad ID\", each if _ = \"\" then null else _, type nullable text}, {\"Country\", each if _ = \"\" then null else _, type nullable text}, {\"Job board\", each if _ = \"\" then null else _, type nullable text}, {\"Role\", each if _ = \"\" then null else _, type nullable text}, {\"Level\", each if _ = \"\" then null else _, type nullable text}, {\"Date posted\", each if _ = \"\" then null else Date.FromText(_, [Format=\"yyyy-MM-dd\", Culture=\"en-US\"]), type nullable date}})",
+                "in",
+                "    Typed"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "StressRuns",
+        "columns": [
+          {
+            "name": "Country",
+            "dataType": "string",
+            "lineageTag": "009f7ed5-039a-46ae-9c74-bf3ed1bad205",
+            "sourceColumn": "Country",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Demand cut-off",
+            "dataType": "double",
+            "formatString": "0%",
+            "lineageTag": "a594fc50-9816-408a-ba0f-59799a69e58e",
+            "sourceColumn": "Demand cut-off",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Not-required rule",
+            "dataType": "string",
+            "lineageTag": "b64111a9-db74-431d-b43f-3bd2ea9d2bb8",
+            "sourceColumn": "Not-required rule",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Ads counted",
+            "dataType": "string",
+            "lineageTag": "79b75b7c-0da6-4fc5-9d54-de032e700128",
+            "sourceColumn": "Ads counted",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Gap",
+            "dataType": "double",
+            "formatString": "0",
+            "lineageTag": "58fb8c2e-0f38-4d28-9ea8-c63145a4ce0f",
+            "sourceColumn": "Gap",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Label",
+            "dataType": "string",
+            "lineageTag": "d80d6ed1-22cc-43f0-b475-42bab8f5e1b4",
+            "sourceColumn": "Label",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Skills test",
+            "dataType": "string",
+            "lineageTag": "32254608-0e21-49e9-91c1-1d4ed7abf559",
+            "sourceColumn": "Skills test",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Change test",
+            "dataType": "string",
+            "lineageTag": "5c38e3fd-7d7d-4c94-8cfd-354e4be650b2",
+            "sourceColumn": "Change test",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "AI test",
+            "dataType": "string",
+            "lineageTag": "a2ea09be-56b2-4f02-b481-28b1e4c9ea25",
+            "sourceColumn": "AI test",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "cabeffcd-c38c-42da-aea7-3932d2f84e4d",
+        "partitions": [
+          {
+            "name": "StressRuns",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(DataFolder & \"StressRuns.csv\"), [Delimiter = \",\", Columns = 9, Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),",
+                "    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),",
+                "    Typed = Table.TransformColumns(Promoted, {{\"Country\", each if _ = \"\" then null else _, type nullable text}, {\"Demand cut-off\", each if _ = \"\" then null else Number.FromText(_, \"en-US\"), type nullable number}, {\"Not-required rule\", each if _ = \"\" then null else _, type nullable text}, {\"Ads counted\", each if _ = \"\" then null else _, type nullable text}, {\"Gap\", each if _ = \"\" then null else Number.FromText(_, \"en-US\"), type nullable number}, {\"Label\", each if _ = \"\" then null else _, type nullable text}, {\"Skills test\", each if _ = \"\" then null else _, type nullable text}, {\"Change test\", each if _ = \"\" then null else _, type nullable text}, {\"AI test\", each if _ = \"\" then null else _, type nullable text}})",
+                "in",
+                "    Typed"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "_Measures",
+        "columns": [
+          {
+            "name": "Placeholder",
+            "dataType": "int64",
+            "isDataTypeInferred": true,
+            "isHidden": true,
+            "isNameInferred": true,
+            "lineageTag": "06e2af74-994c-41b7-94c8-fc9042ceef3f",
+            "sourceColumn": "[Placeholder]",
+            "summarizeBy": "none",
+            "type": "calculatedTableColumn"
+          }
+        ],
+        "lineageTag": "c83d58f8-ceed-4e87-978a-8df1cd01f4aa",
+        "measures": [
+          {
+            "name": "Ads",
+            "expression": "IF ( HASONEVALUE ( Country[Country] ), MAX ( Country[Ads entry/junior] ) )",
+            "formatString": "0",
+            "lineageTag": "b0c4d6f9-817b-4a9f-b714-f1be23ede079"
+          },
+          {
+            "name": "Label",
+            "expression": "IF ( HASONEVALUE ( Country[Country] ), MAX ( Country[Label] ) )",
+            "lineageTag": "07c9e495-8fc9-48db-a32a-66d300b1d272"
+          },
+          {
+            "name": "Learn first",
+            "expression": "IF ( HASONEVALUE ( Country[Country] ), MAX ( Country[Learn first] ) )",
+            "lineageTag": "8aca55e6-d8fe-4346-a563-c82239927e49"
+          },
+          {
+            "name": "Learn on your own",
+            "expression": "IF ( HASONEVALUE ( Country[Country] ), MAX ( Country[Learn on your own] ) )",
+            "lineageTag": "ff6960a3-6e0a-4b18-8931-a8c8fc39a588"
+          },
+          {
+            "name": "AI test",
+            "expression": "IF ( HASONEVALUE ( Country[Country] ), MAX ( Country[AI test] ) )",
+            "lineageTag": "5fb42994-9fe7-4348-9ec0-d64a4a1488f0"
+          },
+          {
+            "name": "Grid share",
+            "expression": [
+              "VAR d = SUM ( AreaCountry[Demand entry/junior] )",
+              "RETURN IF ( MAX ( AreaCountry[Wanted] ) = 1, d )"
+            ],
+            "formatString": "0%",
+            "lineageTag": "c209b2ca-09db-4395-b22f-d73ad26448c4"
+          },
+          {
+            "name": "Area color",
+            "expression": [
+              "VAR s = MAX ( AreaCountry[Status] )",
+              "RETURN SWITCH ( s, \"Wanted, not required\", \"#FF6B6B\", \"Wanted, required\", \"#3A9A6C\", \"#22262E\" )"
+            ],
+            "lineageTag": "0c5e8b32-1b19-4d47-b297-fcb336c57cb3"
+          },
+          {
+            "name": "Area font",
+            "expression": [
+              "VAR s = MAX ( AreaCountry[Status] )",
+              "RETURN SWITCH ( s, \"Not wanted\", \"#22262E\", \"Wanted, required\", \"#3A9A6C\", \"#FFFFFF\" )"
+            ],
+            "lineageTag": "1e74dfeb-bc0d-4635-be1d-c314cc69b1d4"
+          },
+          {
+            "name": "Anthropic",
+            "expression": "100 * AVERAGE ( Role[Anthropic exposure] )",
+            "formatString": "0",
+            "lineageTag": "d1140968-24ea-4d61-8a98-d1d8cff35751"
+          },
+          {
+            "name": "Microsoft",
+            "expression": "100 * AVERAGE ( Role[Microsoft score] )",
+            "formatString": "0",
+            "lineageTag": "82db1156-d93f-4e1e-9b8c-2d15c34d100f"
+          },
+          {
+            "name": "GPTs are GPTs",
+            "expression": "100 * AVERAGE ( Role[GPTs-are-GPTs score] )",
+            "formatString": "0",
+            "lineageTag": "78a224c7-e7c0-4a74-9250-7edcb3d59409"
+          },
+          {
+            "name": "ILO 2025",
+            "expression": "100 * AVERAGE ( Role[ILO 2025 score] )",
+            "formatString": "0",
+            "lineageTag": "7ae56ffc-caf7-4a32-b398-67402873a93f"
+          },
+          {
+            "name": "Skills test",
+            "expression": "IF ( HASONEVALUE ( Country[Country] ), MAX ( Country[Skills test] ) )",
+            "lineageTag": "e66a90b8-5fe8-4b19-9051-ff3fc4704f03"
+          },
+          {
+            "name": "Change test",
+            "expression": "IF ( HASONEVALUE ( Country[Country] ), MAX ( Country[Change test] ) )",
+            "lineageTag": "3fbd4c06-3af8-46fb-a282-ea800889ccdc"
+          },
+          {
+            "name": "Skills test cell",
+            "expression": "IF ( HASONEVALUE ( Country[Country] ), IF ( MAX ( Country[Label] ) = \"Not enough ads\", \"\", MAX ( Country[Skills test] ) ) )",
+            "lineageTag": "c6606682-2a7e-4901-bdfc-508ed22e2d15"
+          },
+          {
+            "name": "Skills test back",
+            "expression": "SWITCH ( [Skills test cell], \"Pass\", \"#2B6CB0\", \"Partial\", \"#4A5260\", \"Fail\", \"#C94444\", \"#1C2028\" )",
+            "lineageTag": "88237134-61d4-40ca-b7c4-006a5521c7fd"
+          },
+          {
+            "name": "Change test cell",
+            "expression": "IF ( HASONEVALUE ( Country[Country] ), IF ( MAX ( Country[Label] ) = \"Not enough ads\", \"\", MAX ( Country[Change test] ) ) )",
+            "lineageTag": "f9d82431-aeda-4ead-9142-b48d77f9534c"
+          },
+          {
+            "name": "Change test back",
+            "expression": "SWITCH ( [Change test cell], \"Pass\", \"#2B6CB0\", \"Partial\", \"#4A5260\", \"Fail\", \"#C94444\", \"#1C2028\" )",
+            "lineageTag": "4206b69f-663c-4c42-9f88-a1a2afb21afe"
+          },
+          {
+            "name": "AI test cell",
+            "expression": "IF ( HASONEVALUE ( Country[Country] ), IF ( MAX ( Country[Label] ) = \"Not enough ads\", \"\", MAX ( Country[AI test] ) ) )",
+            "lineageTag": "00950913-394a-41d4-9d17-d7d785f57419"
+          },
+          {
+            "name": "AI test back",
+            "expression": "SWITCH ( [AI test cell], \"Pass\", \"#2B6CB0\", \"Partial\", \"#4A5260\", \"Fail\", \"#C94444\", \"#1C2028\" )",
+            "lineageTag": "e37b246f-b7a1-473e-903a-5cb1de96bf55"
+          },
+          {
+            "name": "Result",
+            "expression": "VAR l = [Label] RETURN SWITCH ( l, \"Not enough ads\", \"No result\", \"Outdated (hint)\", \"Leans outdated\", l )",
+            "lineageTag": "db6ca63e-4d16-40ed-8398-c1eb8f8b6efa"
+          },
+          {
+            "name": "Result color",
+            "expression": "SWITCH ( [Result], \"Outdated\", \"#FF6B6B\", \"Leans outdated\", \"#FF6B6B\", \"Partly outdated\", \"#F3F4F6\", \"Nearly keeping up\", \"#8EC3F5\", \"Keeping up\", \"#4DA3FF\", \"#8D96A3\" )",
+            "lineageTag": "e8747c15-40ae-439c-ae6a-100643a17cf1"
+          },
+          {
+            "name": "Data dot",
+            "expression": "IF ( HASONEVALUE ( Country[Country] ), UNICHAR ( 9679 ) )",
+            "lineageTag": "e33153cb-15af-47e4-add7-24178d9a7055"
+          },
+          {
+            "name": "Dot color",
+            "expression": "VAR a = [Ads] RETURN IF ( a >= 60, \"#4FAE7E\", IF ( a >= 30, \"#D4A03A\", \"#E05555\" ) )",
+            "lineageTag": "6c17147e-455c-4509-a404-ec35c6e9351f"
+          },
+          {
+            "name": "Gap font",
+            "expression": "IF ( [Learn first] = \"Nothing missing\", \"#7FD1A3\", \"#FF7B7B\" )",
+            "lineageTag": "ec273ca3-058a-46e1-8688-f41a29c32a5b"
+          },
+          {
+            "name": "Area AI",
+            "expression": "AVERAGE ( SkillArea[Area AI score] )",
+            "formatString": "0",
+            "lineageTag": "19bf81e9-8be3-4dd3-b7ee-b7a69cb403b1"
+          },
+          {
+            "name": "Area required by",
+            "expression": "CALCULATE ( DISTINCTCOUNT ( Coverage[ID] ), Coverage[Coverage] = \"Required\" )",
+            "formatString": "0",
+            "lineageTag": "52a85572-cbfe-4255-a1d3-0704726ad084"
+          },
+          {
+            "name": "Area AI color",
+            "expression": "IF ( [Area required by] * 2 >= CALCULATE ( DISTINCTCOUNT ( Coverage[ID] ), ALL ( Coverage ) ), \"#3A9A6C\", \"#FF6B6B\" )",
+            "lineageTag": "b4b596dc-d8ab-4de9-8d44-01ec690ce3bb"
+          },
+          {
+            "name": "Required words",
+            "expression": "IF ( HASONEVALUE ( AreaCountry[Skill area] ) && HASONEVALUE ( AreaCountry[Country] ), MAX ( AreaCountry[Required text] ) )",
+            "lineageTag": "800bc05f-ffa0-4189-9e13-e004b6bde585"
+          },
+          {
+            "name": "Area req share",
+            "expression": "DIVIDE ( [Area required by], CALCULATE ( DISTINCTCOUNT ( Coverage[ID] ), ALL ( Coverage ) ) )",
+            "formatString": "0%",
+            "lineageTag": "be2cda8f-5efb-4a50-bb6c-eee009edb4bc"
+          },
+          {
+            "name": "AI use svg",
+            "dataCategory": "ImageUrl",
+            "expression": [
+              "VAR v = SUM ( AIUse[Share] ) VAR w = MAX ( AIUse[Kind] ) = \"World\"",
+              "VAR c = IF ( w, \"%238D96A3\", \"%234DA3FF\" ) VAR x = 6 + v / 0.8 * 290",
+              "RETURN IF ( HASONEVALUE ( AIUse[Name] ), \"data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='336' height='18'>\"",
+              "  & \"<line x1='6' y1='9' x2='\" & x & \"' y2='9' stroke='\" & c & \"' stroke-width='2'/>\"",
+              "  & \"<circle cx='\" & x & \"' cy='9' r='5.5' fill='\" & c & \"'/>\"",
+              "  & \"<text x='\" & ( x + 13 ) & \"' y='13' font-family='Segoe UI' font-size='12' fill='%23C3C9D2'>\" & FORMAT ( v * 100, \"0.0\" ) & \"%25</text></svg>\" )"
+            ],
+            "lineageTag": "45e2e6ec-69ae-4a86-94b4-a86a0033315f"
+          },
+          {
+            "name": "Job chart svg",
+            "dataCategory": "ImageUrl",
+            "expression": [
+              "VAR k = 4.6 VAR x0 = 158",
+              "VAR t = ADDCOLUMNS ( ALL ( Role[Job], Role[Job order] ), \"@v\", CALCULATE ( ( [Anthropic] + [Microsoft] + [GPTs are GPTs] + [ILO 2025] ) / 4 ) )",
+              "VAR va = AVERAGEX ( t, [@v] ) VAR xm = x0 + va * k",
+              "VAR grid = CONCATENATEX ( GENERATESERIES ( 0, 60, 10 ), VAR gx = x0 + [Value] * k RETURN",
+              "    \"<line x1='\" & gx & \"' y1='30' x2='\" & gx & \"' y2='146' stroke='%23555B66' stroke-width='0.8' stroke-dasharray='1 4'/>\"",
+              "    & \"<text x='\" & gx & \"' y='25' text-anchor='middle' font-family='Segoe UI' font-size='11' fill='%238D96A3'>\" & [Value] & \"</text>\", \"\" )",
+              "VAR rws = CONCATENATEX ( t, VAR y = 40 + ( Role[Job order] - 1 ) * 16.5 VAR x = x0 + [@v] * k RETURN",
+              "    \"<text x='2' y='\" & ( y + 4 ) & \"' font-family='Segoe UI' font-size='13' fill='%23F3F4F6'>\" & Role[Job] & \"</text>\"",
+              "    & \"<line x1='\" & x0 & \"' y1='\" & y & \"' x2='\" & x & \"' y2='\" & y & \"' stroke='%234DA3FF' stroke-width='2'/>\"",
+              "    & \"<circle cx='\" & x & \"' cy='\" & y & \"' r='5.5' fill='%234DA3FF'/>\"",
+              "    & \"<text x='488' y='\" & ( y + 4 ) & \"' text-anchor='middle' font-family='Segoe UI' font-size='13' fill='%23F3F4F6'>\" & FORMAT ( [@v], \"0\" ) & \"</text>\", \"\", Role[Job order], ASC )",
+              "RETURN \"data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='520' height='170'>\"",
+              "    & grid",
+              "    & \"<path d='M\" & ( xm - 6 ) & \" 3 L\" & ( xm + 6 ) & \" 3 L\" & xm & \" 11 Z' fill='%23B4B2A9'/>\"",
+              "    & \"<text x='\" & ( xm + 10 ) & \"' y='11' font-family='Segoe UI' font-size='11' fill='%23B4B2A9'>All jobs: \" & FORMAT ( va, \"0\" ) & \"</text>\"",
+              "    & \"<line x1='456' y1='16' x2='456' y2='170' stroke='%23353B47' stroke-width='1'/>\"",
+              "    & \"<text x='488' y='25' text-anchor='middle' font-family='Segoe UI' font-size='11' fill='%238D96A3'>Average</text>\"",
+              "    & rws",
+              "    & \"<line x1='0' y1='150' x2='520' y2='150' stroke='%23353B47' stroke-width='1'/>\"",
+              "    & \"<text x='2' y='165' font-family='Segoe UI' font-size='12' fill='%23C3C9D2'>All seven jobs</text>\"",
+              "    & \"<text x='488' y='165' text-anchor='middle' font-family='Segoe UI' font-size='12' fill='%23C3C9D2'>\" & FORMAT ( va, \"0\" ) & \"</text></svg>\""
+            ],
+            "lineageTag": "05bcd8e4-5737-4d52-90eb-b853421327d9"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "_Measures",
+            "mode": "import",
+            "source": {
+              "expression": "ROW ( \"Placeholder\", 0 )",
+              "type": "calculated"
+            }
+          }
+        ]
+      },
+      {
+        "name": "AIUse",
+        "columns": [
+          {
+            "name": "Name",
+            "dataType": "string",
+            "lineageTag": "a79ba313-4090-4e3f-af79-326fbfc9db5b",
+            "sortByColumn": "Order",
+            "sourceColumn": "Name",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Share",
+            "dataType": "double",
+            "lineageTag": "084d7691-3928-412f-8a21-125bfc2041ed",
+            "sourceColumn": "Share",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Kind",
+            "dataType": "string",
+            "lineageTag": "86246c42-3c99-4152-8acf-e0eb9c1c265f",
+            "sourceColumn": "Kind",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Order",
+            "dataType": "int64",
+            "expression": "RANKX ( ALL ( AIUse ), AIUse[Share], , DESC, Dense )",
+            "isDataTypeInferred": true,
+            "isHidden": true,
+            "lineageTag": "a3833933-2b45-40a5-b2a3-c1cfef313813",
+            "summarizeBy": "none",
+            "type": "calculated"
+          }
+        ],
+        "lineageTag": "df9ce3d7-f870-4fec-a2ce-ba78c3299f9b",
+        "partitions": [
+          {
+            "name": "AIUse",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(DataFolder & \"AIUse.csv\"), [Delimiter = \",\", Columns = 3, Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),",
+                "    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),",
+                "    Typed = Table.TransformColumns(Promoted, {{\"Name\", each if _ = \"\" then null else _, type nullable text}, {\"Share\", each if _ = \"\" then null else Number.FromText(_, \"en-US\"), type nullable number}, {\"Kind\", each if _ = \"\" then null else _, type nullable text}})",
+                "in",
+                "    Typed"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}
